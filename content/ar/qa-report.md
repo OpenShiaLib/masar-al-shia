@@ -1,4 +1,4 @@
-# Source QA — masar-al-shia (ar)
+# Source QA —  (ar)
 
 **Verdict:** source QA clean
 
