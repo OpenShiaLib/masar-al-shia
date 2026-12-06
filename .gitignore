@@ -6,3 +6,7 @@ dist/
 *.log
 
 # keep sources tracked; content/site/pdf/locales will be tracked when created
+
+# release artifacts (regenerate with tools/build_release.py)
+release/
+epub/
