@@ -7,10 +7,10 @@ hero:
   tagline: "17 فصلاً · 63 صفحة طباعية · 198 حاشية"
   actions:
     - text: تنزيل EPUB
-      link: /downloads/masar-al-shia-ar.epub
+      link: https://github.com/OpenShiaLib/masar-al-shia/releases/latest/download/masar-al-shia-ar.epub
       icon: download
     - text: تنزيل PDF
-      link: /downloads/masar-al-shia-ar.pdf
+      link: https://github.com/OpenShiaLib/masar-al-shia/releases/latest/download/masar-al-shia-ar.pdf
       icon: download
 ---
 

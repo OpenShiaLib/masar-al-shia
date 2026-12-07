@@ -5,7 +5,13 @@ template: splash
 hero:
   title: "مسار الشیعة في مختصر تواریخ الشریعة"
   tagline: "17 chapters · 63 print pages · 198 footnotes"
-
+  actions:
+    - text: Download EPUB
+      link: https://github.com/OpenShiaLib/masar-al-shia/releases/latest/download/masar-al-shia-en.epub
+      icon: download
+    - text: Download PDF
+      link: https://github.com/OpenShiaLib/masar-al-shia/releases/latest/download/masar-al-shia-en.pdf
+      icon: download
 ---
 
 This text is published purely as a research reference, without judgement of its content. Publication is not endorsement, recommendation, or an invitation to believe or to act.
