@@ -1,0 +1,2903 @@
+{
+ "schema": "eshia.content/v1",
+ "slug": "masar-al-shia",
+ "language": "ar",
+ "direction": "rtl",
+ "source_language": "ar",
+ "translated_from": "ar",
+ "source_files": [
+  "2606-ar-masarr-j1.epub"
+ ],
+ "stats": {
+  "files": 67,
+  "blocks": 609,
+  "pages": 63,
+  "footnotes": 198,
+  "images": 0,
+  "unresolved_anchors": 0,
+  "volumes": 1
+ },
+ "chapters": [
+  {
+   "id": "ch-001",
+   "title": "مسار الشیعة في مختصر تواریخ الشریعة",
+   "depth": 0,
+   "volume": 1,
+   "source_ref": "2606-A-13900130-masarr-alshiah_split_000.htm",
+   "blocks": [
+    {
+     "type": "h",
+     "level": 1,
+     "text": "The Path of the Shi'a in a Concise History of the Shari'a"
+    }
+   ]
+  },
+  {
+   "id": "ch-002",
+   "title": "هوية الکتاب",
+   "depth": 1,
+   "volume": 1,
+   "source_ref": "2606-A-13900130-masarr-alshiah_split_001.htm",
+   "blocks": [
+    {
+     "type": "h",
+     "level": 2,
+     "text": "Identity of the Book"
+    },
+    {
+     "type": "p",
+     "text": "Author: al-Shaykh al-Mufid"
+    },
+    {
+     "type": "p",
+     "text": "Collection: Sources of Shi'i Hadith - General Section"
+    },
+    {
+     "type": "p",
+     "text": "Edited by: Shaykh Mahdi Najaf"
+    },
+    {
+     "type": "p",
+     "text": "Year of publication: 1414 - 1993 CE"
+    },
+    {
+     "type": "p",
+     "text": "Main entry: al-Mufid, Muhammad b. Muhammad, 413 - 336 AH"
+    },
+    {
+     "type": "p",
+     "text": "Title and statement of responsibility: Masar al-Shi'a fi Mukhtasar Tawarikh al-Shari'a / authored by al-Mufid (may God have mercy on him); edited by Mahdi Najaf"
+    },
+    {
+     "type": "p",
+     "text": "Publication details: [Qom]: al-Mu'tamar al-'Alami li-Alfiyyat al-Shaykh al-Mufid, 1413 AH = 1372."
+    },
+    {
+     "type": "p",
+     "text": "Physical description: 63 pp."
+    },
+    {
+     "type": "p",
+     "text": "Series: (Musannafat al-Shaykh al-Mufid 27)"
+    },
+    {
+     "type": "p",
+     "text": "Note: Bibliography in footnotes"
+    },
+    {
+     "type": "p",
+     "text": "Subject: Imami Shi'i theology -- 4th century AH"
+    },
+    {
+     "type": "p",
+     "text": "Added entry: Najaf, Muhammad Mahdi, editor, 1325 -"
+    },
+    {
+     "type": "p",
+     "text": "Added entry: World Congress for the Millennium of Shaykh al-Mufid (1372: Qom)"
+    },
+    {
+     "type": "p",
+     "text": "LC classification: BP209/6/M7M6 27.J 1372"
+    },
+    {
+     "type": "p",
+     "text": "Dewey classification: 297/4172"
+    },
+    {
+     "type": "p",
+     "text": "National bibliography number: M 72-3008"
+    },
+    {
+     "type": "page",
+     "n": 1
+    }
+   ]
+  },
+  {
+   "id": "ch-003",
+   "title": "مقدمة الكتاب",
+   "depth": 1,
+   "volume": 1,
+   "source_ref": "2606-A-13900130-masarr-alshiah_split_002.htm",
+   "blocks": [
+    {
+     "type": "h",
+     "level": 2,
+     "text": "Introduction to the Book"
+    },
+    {
+     "type": "p",
+     "text": "Masar al-Shi'a fi Mukhtasar Tawarikh al-Shari'a"
+    },
+    {
+     "type": "p",
+     "text": "Authored by: the Imam Shaykh al-Mufid Muhammad b. Muhammad b. al-Nu'man Ibn al-Mu'allim Abi 'Abd Allah al-'Ukbari al-Baghdadi (336 - 413 AH)"
+    },
+    {
+     "type": "p",
+     "text": "Edited by: Shaykh Mahdi Najaf"
+    },
+    {
+     "type": "page",
+     "n": 2
+    }
+   ]
+  },
+  {
+   "id": "ch-004",
+   "title": "الاهداء",
+   "depth": 1,
+   "volume": 1,
+   "source_ref": "2606-A-13900130-masarr-alshiah_split_004.htm",
+   "blocks": [
+    {
+     "type": "h",
+     "level": 2,
+     "text": "Dedication"
+    },
+    {
+     "type": "p",
+     "text": "In the name of God, the Most Gracious, the Most Merciful. Every civilization has days of moment that it commemorates on account of particular occasions bearing significance in its history; they therefore remain immortal among its people, honoured by their adherents with tributes and remembrances, whether they be joyous and happy, or sorrowful. The Islamic civilization has embraced a number of such remembrances, which the Holy Qur'an extolled by the designation \"well-known days\" or \"the days of God\", and sometimes specified by name, such as the Day of Badr, the Day of Hunayn, and the Day of the Confederates..."
+    },
+    {
+     "type": "p",
+     "text": "The determination of those days, and the dating of their events and occurrences, is thus one of the most important matters that the men of Islam must, in general, record and register, and that the community as a whole must immortalize, venerate, and magnify, so that they remain alive in souls and minds and are transmitted to the generations."
+    },
+    {
+     "type": "p",
+     "text": "The Noble Lawgiver has assigned to the various occasions specific functions, each corresponding to the nature of that occasion."
+    },
+    {
+     "type": "p",
+     "text": "Hence it is incumbent upon the believers to know those occasions and days by their dates and"
+    },
+    {
+     "type": "page",
+     "n": 3
+    },
+    {
+     "type": "p",
+     "text": "their observances, for \"knowledge of this chapter\", as Shaykh al-Mufid says in the introduction to this book:"
+    },
+    {
+     "type": "p",
+     "text": "\"is among the adornments of the root of faith, and its neglect is unbecoming of the people of virtue and faith.\""
+    },
+    {
+     "type": "p",
+     "text": "Indeed, concern for this aspect is something we have found the believers and those attentive to the affairs of religion to have upheld since olden times, as the Shaykh said:"
+    },
+    {
+     "type": "p",
+     "text": "\"The righteous among this sect - may God preserve it - have never ceased, throughout the passage of times, to observe these dates, in order to establish acts of worship therein, to draw near through acts of obedience, to perform what must be performed on the aforementioned days, and to uphold the bounds of religion in distinguishing between the times of joy and the times of sorrow.\""
+    },
+    {
+     "type": "p",
+     "text": "The book, as is evident from the headings of its chapters and as the introduction also indicates, is not confined to the mention of joyous occasions alone, but also includes the mention of sorrowful occasions."
+    },
+    {
+     "type": "p",
+     "text": "Hence, what is given in naming the book \"Masar al-Shi'a\" alone is neither accurate nor exhaustive of the content of the book, nor in accord with the intent of the author."
+    },
+    {
+     "type": "p",
+     "text": "What may be gathered from the introduction of the book is that its name is:"
+    },
+    {
+     "type": "p",
+     "text": "\"A Compendium on the History of the Days of the Joys of the Shi'a and Their Acts of Devotion in the Law, and What Differs in Meaning Therefrom.\""
+    },
+    {
+     "type": "p",
+     "text": "This title thus encompasses the dates of the days of joy and the days of sorrow, and the observances and devotions pertaining to each."
+    },
+    {
+     "type": "p",
+     "text": "Likewise, whoever has named it merely \"al-Tawarikh al-Shar'iyya\" has overlooked the mention of the observances, which also constitutes a large part of the content of the book."
+    },
+    {
+     "type": "p",
+     "text": "The Shaykh's method in composing the book is as follows:"
+    },
+    {
+     "type": "page",
+     "n": 4
+    },
+    {
+     "type": "p",
+     "text": "First: he builds upon brevity and concision in mentioning the occasions and explaining the events, relying upon what is devoted to that in his other works, such as the book \"al-Mazar\", \"al-Irshad\", and \"al-Muqni'a\", to which he refers."
+    },
+    {
+     "type": "p",
+     "text": "However, he has spoken with some detail on certain occasions, such as the Day of Ghadir, where he cited the poetry of Hassan on that occasion."
+    },
+    {
+     "type": "p",
+     "text": "And such as the occasion of Imam Ali (peace be upon him) spending the night of the Hijra upon the bed of the Prophet (may God bless him and his Household), shielding him with his own self, and he compared it with the hadith of the Cave."
+    },
+    {
+     "type": "p",
+     "text": "Second: he arranged the book according to the order of the Arabic months, beginning with the month of Ramadan, considering it the first of the months, for the following considerations:"
+    },
+    {
+     "type": "p",
+     "text": "1 - Because of its precedence in the decisive text of the Holy Qur'an.",
+     "n": 1
+    },
+    {
+     "type": "p",
+     "text": "2 - Because it is, according to the Household of the Messenger (may God bless him and his Household), the foremost of the months in the religion of Islam.",
+     "n": 2
+    },
+    {
+     "type": "p",
+     "text": "3 - Because it is the decisive proof separating the sacred months from the month of Rajab among them.",
+     "n": 3
+    },
+    {
+     "type": "p",
+     "text": "This third aspect has not become clear to us, owing to a defect in the available copies; let it therefore be noted."
+    },
+    {
+     "type": "p",
+     "text": "This arrangement of the months of the Arabic year is something in which Shaykh al-Mufid appears to be singular, and there is room for specialists in the study of Islamic historical affairs to investigate it."
+    },
+    {
+     "type": "p",
+     "text": "Third: after mentioning the various occasions in the months, the Shaykh mentions, under the heading of each occasion, what has been transmitted therein of observances - obligatory and recommended - according to what has been reported in the narrations and traditions from the Ahl al-Bayt (peace be upon them)."
+    },
+    {
+     "type": "p",
+     "text": "The particular observations concerning this book are:"
+    },
+    {
+     "type": "p",
+     "text": "1 - It is among the few books that the Shaykh wrote himself, unlike most of his works, which",
+     "n": 1
+    },
+    {
+     "type": "page",
+     "n": 5
+    },
+    {
+     "type": "p",
+     "text": "are from his dictation."
+    },
+    {
+     "type": "p",
+     "text": "Thus one may rely upon its verified copy, and regard its expressions as being from Shaykh al-Mufid himself."
+    },
+    {
+     "type": "p",
+     "text": "2 - The date of the book's composition is the year 389 AH, as stated at its end, and this too is rarely found in his other works and scholarly endeavors.",
+     "n": 2
+    },
+    {
+     "type": "p",
+     "text": "3 - This book - although it is considered an important and authoritative historical source - at the same time benefits those studying the determination of the philosophy of history from the Islamic viewpoint, inasmuch as it is one of the enduring masterpieces of the heritage of Shaykh al-Mufid.",
+     "n": 3
+    },
+    {
+     "type": "p",
+     "text": "And God is the Guardian of success. Written by al-Sayyid Muhammad Rida al-Husayni al-Jalali"
+    },
+    {
+     "type": "page",
+     "n": 6
+    },
+    {
+     "type": "p",
+     "text": "Image"
+    },
+    {
+     "type": "p",
+     "text": "The first page of the original copy"
+    },
+    {
+     "type": "page",
+     "n": 7
+    },
+    {
+     "type": "p",
+     "text": "Image"
+    },
+    {
+     "type": "p",
+     "text": "The date of its copying: the year 391 AH."
+    },
+    {
+     "type": "page",
+     "n": 8
+    },
+    {
+     "type": "p",
+     "text": "Image"
+    },
+    {
+     "type": "p",
+     "text": "The last page of the original copy"
+    },
+    {
+     "type": "page",
+     "n": 9
+    },
+    {
+     "type": "p",
+     "text": "Image"
+    },
+    {
+     "type": "p",
+     "text": "The first page of the original copy"
+    },
+    {
+     "type": "page",
+     "n": 10
+    },
+    {
+     "type": "p",
+     "text": "Image"
+    },
+    {
+     "type": "p",
+     "text": "The first page of copy (B)"
+    },
+    {
+     "type": "page",
+     "n": 11
+    },
+    {
+     "type": "p",
+     "text": "Image"
+    },
+    {
+     "type": "p",
+     "text": "The first page of copy (B)"
+    },
+    {
+     "type": "page",
+     "n": 12
+    },
+    {
+     "type": "p",
+     "text": "Image"
+    },
+    {
+     "type": "p",
+     "text": "The last page of copy (B)"
+    },
+    {
+     "type": "page",
+     "n": 13
+    },
+    {
+     "type": "p",
+     "text": "Image"
+    },
+    {
+     "type": "p",
+     "text": "The last page of copy (B)"
+    },
+    {
+     "type": "page",
+     "n": 14
+    },
+    {
+     "type": "p",
+     "text": "Masār al-Shīʿa fī Mukhtaṣar Tawārīkh al-Sharīʿa, by the Imam al-Shaykh al-Mufīd Muḥammad ibn Muḥammad ibn al-Nuʿmān Ibn al-Muʿallim Abī ʿAbd Allāh al-ʿUkbarī al-Baghdādī (336–413 AH)"
+    },
+    {
+     "type": "page",
+     "n": 15
+    },
+    {
+     "type": "page",
+     "n": 16
+    },
+    {
+     "type": "p",
+     "text": "In the name of God, the Most Gracious, the Most Merciful. Praise be to God for that of His wisdom through which He has given us insight, for that of the path of His mercy to which He has guided us, for that of His acts of obedience which He has made easy for us (1), and for that of His benefits which He has bestowed upon us for the perpetuity of His bliss (2) in His Paradise. May God bless His elect from among His creation, Muḥammad, and the pure Imams from his progeny, and grant them abundant peace (3).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "In the two manuscript copies (B) and (C): \"and that of His obedience which He has made easy for him\"."
+      },
+      {
+       "ref": 2,
+       "text": "In the two manuscript copies (B) and (C): \"the fruit-bearing for the perpetuity of His bounty\"."
+      },
+      {
+       "ref": 3,
+       "text": "In the two manuscript copies (B) and (C): \"with a salutation\"."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Now then (4): I have taken note—may God (Most High) support you—of what you have mentioned regarding the need for a concise work on the history of the days of rejoicing of the Shīʿa and their observances, among the acts of devotion prescribed in the sacred law, and of that which differs in meaning, so that belief may be in accordance with its requirement. By my life, the knowledge of",
+     "footnotes": [
+      {
+       "ref": 4,
+       "text": "In the two manuscript copies (B) and (C): \"(and)\"."
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 17
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "this subject (1) is among the adornments of the people of faith, and among that whose neglect by people of merit and faith is reprehensible.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "In the two manuscript copies (B) and (C): \"the book\"."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The righteous among this community—may God guard it—have never ceased, throughout the passage of time, to observe these dates, for the establishment of acts of worship therein, for drawing near through acts of obedience, for the practice of what must be performed on the aforementioned days (2), and for upholding the ordinances of the religion in distinguishing between the times of rejoicing and the times of sorrow.",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "In the two manuscript copies (B) and (C): \"for the days\"."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Some of our shaykhs among the people of transmission—may God grant them success—(3) set down in this regard a small portion, which they did not present in the manner that the soul would prefer, and they omitted the greater part of what was intended to be practised of it (4), on account of the brevity to which they adhered. I, by the will and aid of God, shall set down in this book chapters comprising what has preceded of what (5) we have mentioned, and containing such additions as will greatly benefit whoever contemplates them, discerns them, and reads them (6). Then, when (7) I reach, in each of its sections, the mention of the observances, I shall explain from them what can be usefully stated with concision, and I shall make clear, concerning every observance about which the report is most explicit (8),",
+     "footnotes": [
+      {
+       "ref": 3,
+       "text": "In the two manuscript copies (B) and (C): \"knowledge\"."
+      },
+      {
+       "ref": 4,
+       "text": "What is between parentheses is omitted from the two copies (B) and (C)."
+      },
+      {
+       "ref": 5,
+       "text": "In (B): \"to whom\"; and in (C): \"for what\"."
+      },
+      {
+       "ref": 6,
+       "text": "In the two manuscript copies (B) and (C): \"and understood its meaning\"."
+      },
+      {
+       "ref": 7,
+       "text": "In the two manuscript copies (B) and (C): \"and when\"."
+      },
+      {
+       "ref": 8,
+       "text": "In the two manuscript copies (B) and (C): \"above\"."
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 18
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "by explanation and elucidation, and I have given most of the discourse in summary [for fear of causing weariness through prolixity] (1), so that the examiner, when he comes upon its description (2), may gain increased insight for himself in extracting it from the original sources, through the purport of the utterance and the proof.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "(2) In the two manuscript copies (B) and (C): \"in it, and it leads to weariness and prolixity\"."
+      },
+      {
+       "ref": 2,
+       "text": "(3) In the two manuscript copies (B) and (C): \"its reality\"."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "I shall place first, in what I arrange of the mention of the months, the month of Ramadan, on account of its precedence in the decisive verses of the Holy Qur'an, on account of the acts of worship and means of drawing near to God that it contains (3), on account of its being, with the Household of the Messenger (peace be upon him) and (peace be upon them), the first of the months in the religion of Islam (4), and as a proof of the occurrence of all the sacred months in every year in accordance with what clear exposition has established and upon which the totality of reports (5) is in agreement: namely, the separateness of Rajab, and the contiguity of the rest of them without gap or (6) separation, and the possibility of their occurring more than once in a single year contrary to this order (7).",
+     "footnotes": [
+      {
+       "ref": 3,
+       "text": "(4) In the two manuscript copies (B) and (C): \"of worship and acts of devotion\"."
+      },
+      {
+       "ref": 4,
+       "text": "(5) Al-Kulayni, may God have mercy on him, narrated in al-Kāfī, vol. 4, p. 65, hadith no. 1, with his chain from Abū ʿAbd Allāh (peace be upon him), who said: \"The months with God are twelve months in the Book of God on the day He created the heavens and the earth; so the first of the months is the month of God (Mighty and Majestic), and it is the month of Ramadan...\" to the end of it. And al-Tusi said in Miṣbāḥ al-Mutahajjid, p. 484: \"Because what is well-known from the reports of our companions is that the month of Ramadan is the first of the year\"."
+      },
+      {
+       "ref": 5,
+       "text": "(6) Not found in the two manuscript copies (B) and (C)."
+      },
+      {
+       "ref": 6,
+       "text": "(7) Not found in copy (C)."
+      },
+      {
+       "ref": 7,
+       "text": "(8) What is between brackets is omitted from copy (B), and in the two manuscript copies (B) and (C) \"prolixity\" is added."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And I shall follow the discourse concerning the months that come after it (8) in sequence, until the conclusion of that in full, and in God I seek aid.",
+     "footnotes": [
+      {
+       "ref": 8,
+       "text": "(9) In the two manuscript copies (B) and (C): \"comes\"."
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 19
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "1- (2) In the two manuscript copies (B) and (C): \"in it, and it leads to weariness and prolixity\"."
+    },
+    {
+     "type": "p",
+     "text": "2- (3) In the two manuscript copies (B) and (C): \"its reality\"."
+    },
+    {
+     "type": "p",
+     "text": "3- (4) In the two manuscript copies (B) and (C): \"of worship and acts of devotion\"."
+    },
+    {
+     "type": "p",
+     "text": "4- (5) Al-Kulayni, may God have mercy on him, narrated in al-Kāfī, vol. 4, p. 65, hadith no. 1, with his chain from Abū ʿAbd Allāh (peace be upon him), who said: \"The months with God are twelve months in the Book of God on the day He created the heavens and the earth; so the first of the months is the month of God (Mighty and Majestic), and it is the month of Ramadan...\" to the end of it. And al-Tusi said in Miṣbāḥ al-Mutahajjid, p. 484: \"Because what is well-known from the reports of our companions is that the month of Ramadan is the first of the year\"."
+    },
+    {
+     "type": "p",
+     "text": "5- (6) Not found in the two manuscripts (B) and (J)."
+    },
+    {
+     "type": "p",
+     "text": "6- (7) Not found in manuscript (J)."
+    },
+    {
+     "type": "p",
+     "text": "7- (8) What is between the brackets is omitted from manuscript (B), and in the two manuscripts (B) and (J) of the manuscripts there is the addition: (prolongation)."
+    },
+    {
+     "type": "p",
+     "text": "8- (9) In the two manuscripts (B) and (J) of the manuscripts: \"it comes\"."
+    }
+   ]
+  },
+  {
+   "id": "ch-005",
+   "title": "شهر رمضان",
+   "depth": 1,
+   "volume": 1,
+   "source_ref": "2606-A-13900130-masarr-alshiah_split_021.htm",
+   "blocks": [
+    {
+     "type": "h",
+     "level": 2,
+     "text": "The Month of Ramadan"
+    },
+    {
+     "type": "p",
+     "text": "The Month of Ramadan: this month is the master of months, according to the report transmitted from the Master of the Messengers (may God bless him and his Household) (1).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "Al-Shaykh al-Kulayni, may his secret be sanctified, reported in al-Kafi, vol. 4, p. 67, by his chain from Abu Ja'far (peace be upon him), who said: The Messenger of God (may God bless him and his Household) said, when the month of Ramadan had arrived — and that was when three nights remained of Sha'ban — he said to Bilal: \"Call the people.\" So the people were gathered, then he ascended the pulpit, praised God and extolled Him, then said: \"O people, this month God has distinguished you with it and honoured you with it, and it is the master of months; a night in it is better than a thousand months...\" to the end of the sermon.\nAnd it was reported by al-Shaykh al-Saduq in al-Faqih 2:59, hadith no. 255, and by al-Shaykh al-Tusi in al-Tahdhib, vol. 4, p. 192, hadith no. 549."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It is the spring of the believers (2), according to the manifest report from the truthful progeny (peace be upon them), and the righteous used to call it the racecourse.",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "Al-Shaykh al-Musannif, may his secret be sanctified, reported it in al-Muqni'a (Book of Fasting, Chapter on the Practices of the Month of Ramadan and Others) from al-Baqir (peace be upon him), that he said: \"For everything there is a spring, and the spring of the Holy Qur'an is the month of Ramadan.\"\nAnd al-Shaykh al-Saduq reported it in Thawab al-A'mal: 129, the first hadith."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "In it the gates of the Gardens are opened, the gates of the Fires are shut, and the rebellious devils are fettered. God (Most High) has described it with blessedness in the Wise Remembrance (3), has informed of the sending down of the Manifest Qur'an in it, and has borne witness to the merit of one of its nights over a thousand months counted by those who count (4).",
+     "footnotes": [
+      {
+       "ref": 3,
+       "text": "An allusion to the saying of God (Most High) in Surat al-Dukhan: 2: \"Indeed We sent it down on a blessed night; indeed We have ever been warning.\""
+      },
+      {
+       "ref": 4,
+       "text": "An allusion to the saying of God (Most High) in Surat al-Qadr: \"The Night of Decree is better than a thousand months.\""
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 20
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "The first night of it is that in which the intention (1) for fasting is obligatory.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "In the two manuscripts (B) and (J) of the manuscripts: \"the intention in it is obligatory.\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It is recommended to receive it with the ritual bath at the setting (2) of the sun, and to purify oneself (3) from defilements for it. On its first night there is the supplication of the new moon upon sighting the crescent (4), and in it begins the performance of the supererogatory prayers of the nights of the month of Ramadan, which are a thousand rak'as from the beginning of the month to its end, in a known order transmitted in the authoritative sources from the truthful ones of the Family of Muhammad (5) (peace be upon them) (6).",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "In the two manuscripts (B) and (J) of the manuscripts: \"obligation.\""
+      },
+      {
+       "ref": 3,
+       "text": "In the two manuscripts (B) and (J) of the manuscripts: \"and purification.\""
+      },
+      {
+       "ref": 4,
+       "text": "Al-Musannif, may his secret be sanctified, reported it in al-Muqni'a, Book of Fasting, Chapter on the Supplication upon the Rising of the Crescent. And al-Shaykh al-Tusi reported it in al-Tahdhib, vol. 4, p. 196, hadith no. 562, by his chain to Abu Ja'far (peace be upon him), who said: When the crescent of the month of Ramadan appeared, the Messenger of God (may God bless him and his Household) would face the qibla, raise his hands, and say: \"O God, let it rise upon us with security and faith...\" to the end of the supplication. And al-Shaykh al-Tusi reported in the same source, hadith no. 563, by his chain from al-Sadiq (peace be upon him), who said: When the month of Ramadan appeared, the Commander of the Faithful would face the qibla, raise his hands, and say: \"O God, let it rise upon us with security and faith...\" to the end of it."
+      },
+      {
+       "ref": 5,
+       "text": "Not in \"B\"."
+      },
+      {
+       "ref": 6,
+       "text": "See the detail of that in al-Muqni'a by al-Musannif, may his secret be sanctified (Book of Prayer, Chapter on the Prayer of the Month of Ramadan), and what al-Shaykh al-Tusi reported in al-Tahdhib, vol. 3, p. 66, hadith no. 218."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It is recommended in it to begin with the recitation of a part of the Holy Qur'an, to be recited thereafter to its end three times in repetition."
+    },
+    {
+     "type": "p",
+     "text": "It is also recommended in it to have intercourse with women in what is lawful, not in what is unlawful, so that by that a person may remove from himself the incitements to intercourse in its morning during the day,"
+    },
+    {
+     "type": "page",
+     "n": 21
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "and his fast may remain sound in its completeness. In it there is the supplication of the opening, and it is set forth in many books in the Book of Fasting (1).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "See al-Muqni'a: 51."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the first day of the month of Ramadan the intention of obligation (2) for fasting is obligatory, and after the dawn prayer on it there is a specific, appointed supplication, well known from the Imams of (3) the Family of Muhammad (peace be upon them).",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "In the two manuscripts (B) and (J) of the manuscripts: \"from it begins the obligation.\""
+      },
+      {
+       "ref": 3,
+       "text": "In B: \"from the Imams.\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On its sixth day God sent down the Torah upon Musa ibn 'Imran (peace be upon him) (4).",
+     "footnotes": [
+      {
+       "ref": 4,
+       "text": "This was also reported by al-Shaykh al-Kulayni in al-Kafi, vol. 4, p. 157, hadith no. 5, by al-Shaykh al-Saduq in Man La Yahduruhu al-Faqih, vol. 2, p. 102, hadith no. 457, and by al-Shaykh al-Tusi in al-Tahdhib, vol. 4, p. 193, hadith no. 552."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And in it, in (5) the year two hundred and one of the Hijra (6), the pledge of allegiance took place to our master Abu al-Hasan 'Ali ibn Musa al-Rida (peace be upon him) (7). It is a noble day in which the joy of the believers is renewed, and on it almsgiving and kindness to the poor are recommended, as well as abundant thanksgiving to God, may His name be exalted, for what He made manifest therein of the right of the Family of Muhammad (peace be upon them), and for the mortification of the hypocrites.",
+     "footnotes": [
+      {
+       "ref": 5,
+       "text": "What is between the brackets is omitted from manuscript \"B\"."
+      },
+      {
+       "ref": 6,
+       "text": "In the two manuscripts (B) and (J) of the manuscripts: \"of the Hijra\"."
+      },
+      {
+       "ref": 7,
+       "text": "Al-Ya'qubi mentioned in his Tarikh 2:448 that it was on Monday, the seventh of the month of Ramadan, in the year 201 AH."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the tenth day of it, in the tenth year of the Bi'tha, which was three years before the Hijra,"
+    },
+    {
+     "type": "page",
+     "n": 22
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "years, the Mother of the Believers Khadija bint Khuwaylid (1) (may God be pleased with her) passed away, and may He lodge her in the Gardens of Bliss (2).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "This is also mentioned by Abu al-Faraj al-Isfahani in Maqatil al-Talibiyyin: 48, and by Ibn Sa'd in his Tabaqat 11: 8."
+      },
+      {
+       "ref": 2,
+       "text": "What is between the brackets is omitted from manuscript copy (B), and in manuscript copies (B) and (C) there is added: \"and may He be well pleased with her.\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the twelfth (3) day, the Gospel was sent down upon 'Isa son of Maryam (peace be upon him) (4).",
+     "footnotes": [
+      {
+       "ref": 3,
+       "text": "Omitted from \"B and C\"."
+      },
+      {
+       "ref": 4,
+       "text": "This was also narrated by the three shaykhs in al-Kafi, vol. 4, p. 157, hadith no. 5; Man La Yahduruhu al-Faqih, vol. 2, p. 102, hadith no. 457; and al-Tahdhib, vol. 4, p. 193, hadith no. 552."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And the day (5) of Fraternization (al-Mu'akhah), on which (6) the Prophet (7) (may God bless him and his Household) established brotherhood among his companions, and established brotherhood between himself and 'Ali (8), may God's blessings be upon them both (9).",
+     "footnotes": [
+      {
+       "ref": 5,
+       "text": "What is between the brackets is omitted from manuscript B, and replaced by the word \"minhu\" that was there. In \"C\": \"and it is the day\"."
+      },
+      {
+       "ref": 6,
+       "text": "In the two manuscripts (B) and (C): \"allati\"."
+      },
+      {
+       "ref": 7,
+       "text": "Omitted from B and C."
+      },
+      {
+       "ref": 8,
+       "text": "See the account of the Fraternization in al-Sira al-Nabawiyya by Ibn Kathir 2: 324–325, and in other books of biography and history."
+      },
+      {
+       "ref": 9,
+       "text": "In the two manuscripts (B) and (C): \"upon them both (peace be upon them)\"."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the night of its middle, the ghusl is recommended, as is the performance of one hundred supererogatory rak'as, reciting in each rak'a of them al-Hamd once and ten times \"Qul huwa Allahu ahad\" (10), apart from the thousand rak'as that we mentioned earlier; and (11) a report has been transmitted concerning the merit of that",
+     "footnotes": [
+      {
+       "ref": 10,
+       "text": "In B and C: \"once, and 'Qul huwa Allahu ahad' ten times)\"."
+      },
+      {
+       "ref": 11,
+       "text": "In the two manuscripts (B) and (C): \"indeed\"."
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 23
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "as a matter of great moment, (1) (2).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "In C: \"its merit is a matter of great moment\"."
+      },
+      {
+       "ref": 2,
+       "text": "This was cited by Shaykh al-Tusi in al-Tahdhib, vol. 3, p. 62, hadith no. 211 and 212."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the middle day of it, in the year three of the Hijra, was the birth of our master Abu Muhammad al-Hasan ibn 'Ali ibn Abi Talib (3) (peace be upon them both) (4).",
+     "footnotes": [
+      {
+       "ref": 3,
+       "text": "What is between the brackets is not in the two manuscripts \"B and C\"."
+      },
+      {
+       "ref": 4,
+       "text": "See Tarikh al-Tabari 2: 537; Maqatil al-Talibiyyin: 49; Dala'il al-Imama: 60; Tabaqat Ibn Sa'd (manuscript); and Shadharat al-Dhahab: 10."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On this same day, in the year one hundred and ninety-five, was born our master Abu Ja'far Muhammad ibn 'Ali ibn Musa (peace be upon them) (5), and it is a day of joy for the believers.",
+     "footnotes": [
+      {
+       "ref": 5,
+       "text": "This was also mentioned by Abu Ja'far al-Tabari in Dala'il al-Imama: 201, and related by al-Majlisi in Bihar al-Anwar 50: 15 from Tarikh al-Ghifari; it is one of the statements mentioned by al-Naysaburi in Rawdat al-Wa'izin 1: 243, and by Ibn Shahrashub in his Manaqib 4: 379. The author did not mention the date of his passing (peace be upon him), except that he said in Kitab al-Ansab from al-Muqni'a: 74: \"He passed away in Baghdad at the end of Dhu al-Qa'da in the year two hundred and twenty.\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It is recommended on it to give alms, to volunteer in good works, and to abound in thanking God (Most High) for the manifestation of His Proof and the establishment of His religion through His vicegerent in the worlds, the son of His Prophet, the master of the messengers, may God's blessings be upon him and his Household and peace."
+    },
+    {
+     "type": "p",
+     "text": "On the night of the seventeenth of it was the Night of Badr, and it is the Night of the Criterion (Laylat al-Furqan) (6), a night of joy for the people of Islam.",
+     "footnotes": [
+      {
+       "ref": 6,
+       "text": "This was also mentioned by al-Tabari in his Tarikh 2: 44 and 294."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The ghusl is recommended in it, as we mentioned on the first night of the month of Ramadan (7).",
+     "footnotes": [
+      {
+       "ref": 7,
+       "text": "In the two manuscripts (B) and (C): \"the month\"."
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 24
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "On the seventeenth day of it took place the encounter with the polytheists at Badr (1), and the descent of the angels with succour from God (Most High) for His Prophet (peace be upon him); the turn of fortune fell upon the people of unbelief and tyranny, the distinction between truth and falsehood became manifest, and thereby came the might of the people of faith and the abasement of the people of misguidance and aggression.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "Al-Tabari mentioned in his Tarikh 2: 44 that the encounter of the Messenger of God (may God bless him and his Household) and peace with the polytheists at Badr was on the morning of the seventeenth of Ramadan. Ibn Kathir narrated in al-Sira al-Nabawiyya 2: 465 from Ibn 'Abbas that the battle of Badr was on Friday, the seventeenth of the month of Ramadan; and this was also stated by 'Urwa ibn al-Zubayr, Qatada, Isma'il, al-Suddi al-Kabir, and Abu Ja'far al-Baqir (peace be upon him)."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It is recommended to give alms on it, and it is recommended on it (2) to abound in thanking God (Most High) for the clear proof with which He has favoured creation (3); and it is a day of festival and joy for the people of Islam.",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "What is between the brackets is omitted from B\"."
+      },
+      {
+       "ref": 3,
+       "text": "In the two manuscripts (B) and (C): \"the people of truth\"\"."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the night of the nineteenth of it, the delegation of the pilgrims is written down (4); on it our master the Commander of the Faithful 'Ali ibn Abi Talib (peace be upon him) was struck the blow by which he fulfilled his vow (peace be upon him); on it there is a ghusl like that which we have mentioned among the ghusls; and on it one prays one hundred rak'as of the thousand rak'as in full.",
+     "footnotes": [
+      {
+       "ref": 4,
+       "text": "This was also narrated by Shaykh al-Tusi in al-Tahdhib, vol. 4, p. 196, hadith no. 561, and Misbah al-Mutahajjid: 570."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It is recommended in it to abound in seeking forgiveness, in sending blessings upon the Prophet of God Muhammad ibn 'Abd Allah (peace be upon him), in imploring God (Most High) to renew punishment upon those who wronged them from among all mankind, and to abound in cursing the killer of the Commander of the Faithful (peace be upon him),"
+    },
+    {
+     "type": "page",
+     "n": 25
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "and it is a night in which the grief of the people of faith is renewed."
+    },
+    {
+     "type": "p",
+     "text": "On the twentieth (1) of it, in the year eight of the Hijra, was the conquest of Mecca (2); and it is a day of festival for the people of Islam, and of joy at God's (Most High) granting victory to His Prophet (peace be upon him), His fulfilment to him of what He had promised, the manifestation of his truth, and the nullification of his enemy.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "In the two manuscripts (B) and (C): \"the twentieth day\"\"."
+      },
+      {
+       "ref": 2,
+       "text": "Al-Tabari said in his Tarikh 3: 69 (Ibn Ishaq said: \"The conquest of Mecca was when ten nights remained of the month of Ramadan in the year eight\")."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It is recommended in it to perform voluntary acts of goodness, to persist in the remembrance of God (Most High), and to give Him thanks for His great bounties."
+    },
+    {
+     "type": "p",
+     "text": "On the twenty-first night of it occurred the Night Journey of the Messenger of God (may God bless him and his Household); on it God raised up Jesus son of Mary (peace be upon them both); on it Moses son of 'Imran (peace be upon him) passed away; on the like of it his executor Joshua son of Nun (peace be upon him) passed away; and on it occurred the passing of the Commander of the Faithful (peace be upon him) in the year (40) forty of the Hijra, when he was sixty-three years of age (3).",
+     "footnotes": [
+      {
+       "ref": 3,
+       "text": "(4) This is the view held by al-Kulayni (may God sanctify his secret) in al-Kafi, vol. 1, p. 452, and by al-Tusi in al-Tahdhib, vol. 4, p. 196, hadith no. 561, in a lengthy hadith in which he said: \"... and the twenty-first night, in which Jesus (peace be upon him) was raised up, in which the executor of Moses (peace be upon him) passed away, and in which the Commander of the Faithful (peace be upon him) passed away.\" And the sermon delivered by Imam al-Hasan (peace be upon him) after the martyrdom of the Commander of the Faithful (peace be upon him) contains an indication of these events. See that in Maqatil al-Talibiyyin: 52; Tarikh al-Tabari 6: 91; Ibn Abi al-Hadid 4: 11; al-Irshad by the author (may God sanctify his secret): 147; and Safwat al-Safwa 1: 126. And the author (may God sanctify his secret) said in al-Irshad: 12: \"The passing of the Commander of the Faithful (peace be upon him)\""
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 26
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "3- (4) This is the view held by al-Kulayni (may God sanctify his secret) in al-Kafi, vol. 1, p. 452, and by al-Tusi in al-Tahdhib, vol. 4, p. 196, hadith no. 561, in a lengthy hadith in which he said: \"... and the twenty-first night, in which Jesus (peace be upon him) was raised up, in which the executor of Moses (peace be upon him) passed away, and in which the Commander of the Faithful (peace be upon him) passed away.\" And the sermon delivered by Imam al-Hasan (peace be upon him) after the martyrdom of the Commander of the Faithful (peace be upon him) contains an indication of these events. See that in Maqatil al-Talibiyyin: 52; Tarikh al-Tabari 6: 91; Ibn Abi al-Hadid 4: 11; al-Irshad by the author (may God sanctify his secret): 147; and Safwat al-Safwa 1: 126. And the author (may God sanctify his secret) said in al-Irshad: 12: \"The passing of the Commander of the Faithful (peace be upon him)\""
+    },
+    {
+     "type": "p",
+     "text": "It is the night in which the griefs of the Household of Muhammad (peace be upon them) and their followers are renewed. The ritual bath in it is as I have mentioned; the prayer of a hundred rak'ahs is like the prayer of the nineteenth night, as we have set forth before; and one should multiply prayers upon Muhammad and the Household of Muhammad (peace be upon them), exert oneself in supplication against their wrongdoers, and persist in imprecation against the killers (1) of the Commander of the Faithful (peace be upon him), against those who struck at that and caused it (2), and against those among the rest of the people who preferred it and were content with it.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "In the two manuscript copies (B) and (C): \"قاتل\"."
+      },
+      {
+       "ref": 2,
+       "text": "In the two manuscript copies (B) and (C): \"وسنه\"."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the twenty-third night of it God (Mighty and Majestic) sent down the Remembrance upon His Prophet, and in it (3) the Night of Decree is hoped for.",
+     "footnotes": [
+      {
+       "ref": 3,
+       "text": "What is between the brackets is omitted from copy (B)."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "In it there is a ritual bath at the setting of the sun, and a prayer of a hundred rak'ahs, reciting in each rak'ah the Opening of the Book and ten times \"Inna anzalnahu fi laylat al-qadr.\" This night is to be kept alive with prayer, supplication, and seeking forgiveness."
+    },
+    {
+     "type": "p",
+     "text": "It is recommended to recite on this night in particular the two surahs (4) al-'Ankabut and al-Rum, for in that there is great reward. It has a supplication from among the supplications prescribed for the nights of the month of Ramadan, and it is a night of great nobility and abundant blessings.",
+     "footnotes": [
+      {
+       "ref": 4,
+       "text": "In B and C: \"surah\"."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the last night of it the supererogatory prayers of the month of Ramadan are concluded. It is recommended in it to complete the recitation of (5) the Holy Qur'an, and to supplicate in it with the supplication of farewell (6). It is a night of great",
+     "footnotes": [
+      {
+       "ref": 5,
+       "text": "Not in the two manuscript copies (B) and (C)."
+      },
+      {
+       "ref": 6,
+       "text": "al-Kulayni reported in al-Kafi, vol. 4, p. 165, hadith no. 6; al-Shaykh al-Saduq in Man la yahduruhu al-faqih 2: 107, hadith no. 463; and al-Tusi in al-Tahdhib, vol. 3, p. 122, hadith no. 267 and 268, with their chains from Abi 'Abd Allah (peace be upon him), a lengthy supplication for bidding farewell to the month of Ramadan, whose beginning is: \"O God, You have said in Your revealed Book: 'The month of Ramadan, in which the Holy Qur'an was sent down.' And this is the month of Ramadan, and it has now elapsed, so I ask You by Your noble Face...\" to the end of the supplication."
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 27
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "blessing (1).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "Added in the two manuscript copies (B) and (C): \"كثيرة الخيرات\"."
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 28
+    },
+    {
+     "type": "hr"
+    }
+   ]
+  },
+  {
+   "id": "ch-006",
+   "title": "شهر شوال",
+   "depth": 1,
+   "volume": 1,
+   "source_ref": "2606-A-13900130-masarr-alshiah_split_030.htm",
+   "blocks": [
+    {
+     "type": "h",
+     "level": 2,
+     "text": "The Month of Shawwal"
+    },
+    {
+     "type": "p",
+     "text": "The month of Shawwal: on its first night there is a ritual bath at the setting of the sun, as we have mentioned for the first night of the month of Ramadan. In it is the supplication of the new moon, which is at the sighting of the crescent. In it begins the takbir upon completion of the obligatory sunset prayer, and it ends upon completion of the 'Id prayer on the day of al-Fitr; thus that is after four prayers."
+    },
+    {
+     "type": "p",
+     "text": "Its explanation is that the worshipper should say, at the salutation (1) of every obligatory prayer: \"God is greatest, God is greatest, God is greatest (2); there is no god but God, and God is greatest; God is greatest; praise be to God for that He has guided us, and to Him belongs thanks for that He has bestowed upon us.\" For thereby the Sunna was established from the Messenger of God (may God bless him and his Household), and the reports have come down with the practice of it from the truthful ones of his progeny (peace be upon them) (3).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "In the two manuscript copies (B) and (C): \"al-taslīm\"."
+      },
+      {
+       "ref": 2,
+       "text": "Not in the two manuscript copies (B) and (C)."
+      },
+      {
+       "ref": 3,
+       "text": "Al-Shaykh al-Kulaynī reported it in al-Kāfī, vol. 4, p. 166, hadith no. 1; al-Shaykh al-Ṣadūq in Man lā yaḥḍuruhu al-faqīh, vol. 2, p. 108, hadith no. 464; and al-Shaykh al-Ṭūsī in al-Tahdhīb, vol. 3, p. 138, hadith no. 311, through their chains from Saʿīd al-Naqqāsh, who said: Abū ʿAbd Allāh said to me: \"There is indeed a takbīr on the occasion of al-Fiṭr, but it is a Sunna practice.\" I said: \"And where is it?\" He said: \"On the night of al-Fiṭr, in the Maghrib and the last ʿIshāʾ prayers, and in the Fajr prayer, and the prayer of the Feast; then it ceases.\" I said: \"How should I say it?\" He said: \"You say: 'God is greatest, God is greatest...'\" to the end, with some variation among them.\nAnd the author explained the takbīr in al-Muqniʿa, p. 33, in this wording: 5 \"God is greatest; there is no god but God, and God is greatest; and praise be to God for that He has guided us, and to Him belongs thanks for that He has bestowed upon us.\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Among the Sunna practices on this night — regarding which reports have come down urging and inciting"
+    },
+    {
+     "type": "page",
+     "n": 29
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "to it — is that a person should prostrate after finishing the obligatory Maghrib prayer and say in his prostration:"
+    },
+    {
+     "type": "p",
+     "text": "(O Possessor of might, O Possessor of bounty, O He who chose Muḥammad and aided him, bless Muḥammad and the Household of Muḥammad, and forgive me every sin I have committed and forgotten, while it is with Thee in a manifest Book.) Then he should say: (I repent unto God) one hundred times (1). And at this saying he should intend that from which he has repented of sins and for which he has felt remorse, if God (Most High) wills.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "Reported by al-Shaykh al-Kulaynī in al-Kāfī, vol. 4, p. 167, hadith no. 3, and in Miṣbāḥ al-mutahajjid, p. 592, with a slight difference in wording."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It is recommended to pray two rakʿas on this night, reciting in the first of them the Opening of the Book once and Sūrat al-Ikhlāṣ one thousand times, and in the second the Opening (2) and Sūrat al-Ikhlāṣ once. For the report has come down that whoever prays these two rakʿas on the night of al-Fiṭr does not depart from his place (3) before there remains between him and God (Most High) any sin but that He has forgiven it.",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "In (B): \"the Opening of the Book\"."
+      },
+      {
+       "ref": 3,
+       "text": "In the two manuscript copies (B) and (C): \"yanfatil\"."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The reports from the Imams of guidance (peace be upon them) are in accord in urging vigil on this night, standing in supplication, seeking forgiveness, and prayer."
+    },
+    {
+     "type": "p",
+     "text": "It has been narrated that the Commander of the Faithful (peace be upon him) used not to sleep on it, but would spend it in prayer, supplication (4), and petition, and he would say (5): \"On this night the hireling is given his wage\" (6).",
+     "footnotes": [
+      {
+       "ref": 4,
+       "text": "What is between the brackets is omitted from copies (B) and (C)."
+      },
+      {
+       "ref": 5,
+       "text": "In the two manuscript copies (B) and (C): \"and it is said\"."
+      },
+      {
+       "ref": 6,
+       "text": "The author reported this in Faḍl Laylat al-Niṣf min Shaʿbān."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The first day of Shawwāl is the day of the Feast of Fast-Breaking (ʿĪd al-Fiṭr), and the feast of the believers was only"
+    },
+    {
+     "type": "page",
+     "n": 30
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "because of their joy at the acceptance of their deeds, the expiation of their evil deeds, the forgiveness of their sins, and the glad tidings that came to them from their Lord — glorified be His name — of the great reward for them for their fasting, their devotions (1), and their striving.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "In the two manuscript copies (B) and (C): \"qurbatihim\"."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On this day there is a ritual bath, and it is a sign of purification from sins, of turning to God (Most High) in seeking needs, and of asking for acceptance."
+    },
+    {
+     "type": "p",
+     "text": "Among the Sunna practices on it are the use of perfume, wearing the finest (2) garments, going out to the open country, and coming forth for the prayer under the sky.",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "In the two manuscript copies (B) and (C): \"most splendid\"."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It is recommended that a person partake of something to eat on it before setting out for (3) the prayer, and the best of that is sugar. It is recommended to partake of some of the soil of al-Ḥusayn (peace be upon him), for in it there is healing from every ailment. And what is taken of it should be a small (4) amount.",
+     "footnotes": [
+      {
+       "ref": 3,
+       "text": "What is between the parentheses is omitted from the two copies (B) and (C)."
+      },
+      {
+       "ref": 4,
+       "text": "Not present in copy (B)."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The Feast prayer on this day is obligatory with the Imam and a Sunna when performed individually. It is two rakʿas, without adhān or iqāma, and its time is when the sun has spread after its redness has gone. In these two rakʿas there are twelve takbīrs: seven in the first, including the takbīr of commencement and that of bowing, and five in the second, including the takbīr of rising. The recitation in them, according to the Household of the Messenger (peace be upon them), comes before the takbīr (5), and the qunūt in them is between every",
+     "footnotes": [
+      {
+       "ref": 5,
+       "text": "See what was reported by al-Shaykh al-Kulaynī in al-Kāfī, vol. 3, p. 459 (Chapter on the prayer of the two Feasts), hadith nos. 1–5; al-Shaykh al-Ṣadūq in Man lā yaḥḍuruhu al-faqīh, p. 324, hadith no. 1484; and al-Shaykh al-Ṭūsī in al-Tahdhīb, vol. 3, p. 131, hadith nos. 284–290, and in al-Istibṣār, vol. 1, p. 448, hadith nos. 1733–1743."
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 31
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "two takbīrs after the recitation."
+    },
+    {
+     "type": "p",
+     "text": "On this day it is obligatory to pay out the fiṭra, and its time is from sunrise until the completion of the Feast prayer. Whoever does not pay it out from his wealth while able to do so before the time of the prayer passes (1) has neglected an obligation and incurred sin. And whoever pays it out from his wealth has discharged what is obligatory, even if finding the poor is difficult for him.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "Dropped from \"B\" and in \"C\": \"al-ẓuhr\"."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The alms of the Fitra is an obligatory duty; the Holy Qur'an has enjoined it, and the Prophet (may God bless him and his Household) established it as a sunna. By it the fast is brought to completion, and it is an expression of gratitude to God (Most High) for the acceptance of deeds. It is nine ratls by the Baghdadi measure of dates, which is the equivalent of one sa', or one sa' of wheat, barley, rice, millet, or raisins, according to what is most commonly used as food in each region, the best of that being dates (2), in accordance with what has come down in the reports (3).",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "What is between brackets is omitted from the two manuscripts (B) and (C)."
+      },
+      {
+       "ref": 3,
+       "text": "See what al-Shaykh al-Tusi narrated in al-Tahdhib, vol. 4, p. 75, hadith no. 210, and 4:85, hadith no. 246-247."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On this very day, the first day of Shawwal in the year (41) forty-one of the Hijra, God (Most High) destroyed one of the Pharaohs of this community, 'Amr ibn al-'As (4), and gave the people of Islam relief from him, and through it joy was multiplied for the believers.",
+     "footnotes": [
+      {
+       "ref": 4,
+       "text": "Al-Tabari said in his Tarikh, 5:181, under the events of the year forty-three: \"In it 'Amr ibn al-'As died in Egypt on the day of Fitr.\" Ibn Hajar mentioned in Tahdhib al-Tahdhib, vol. 8, p. 50, several opinions regarding the year of his death; so note."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the fifteenth day of it, in the year (3) three of the Hijra, the battle of Uhud took place,"
+    },
+    {
+     "type": "page",
+     "n": 32
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "In it was martyred the Lion of God and the Lion of the Messenger of God, the master of the martyrs of his time and age, the uncle of the Messenger of God (may God bless him and his Household), Hamza ibn 'Abd al-Muttalib ibn Hashim ibn 'Abd Manaf (2) (may God be pleased with him) and may He be well pleased with him."
+    },
+    {
+     "type": "p",
+     "text": "On it the distinction was made between those who stood firm with their Prophet (peace be upon him) and those who fled from him among the weak and the hypocrites; and there appeared on this day for the Commander of the Faithful (peace be upon him) such a manifest proof that Gabriel (peace be upon him) proclaimed it among the angels brought nigh, and praised him for his excellence in 'Illiyyin, and the Messenger of God (may God bless him and his Household) made manifest on his account his station in lineage and in religion."
+    },
+    {
+     "type": "p",
+     "text": "It is a day on which the believers refrain from many pleasures because of the calamity that befell the Messenger of God (may God bless him and his Household) in the loss of his uncle and his sincere companions, and because of the harm and pain that reached him through the deed of the polytheists. * * *"
+    },
+    {
+     "type": "page",
+     "n": 33
+    }
+   ]
+  },
+  {
+   "id": "ch-007",
+   "title": "ذو القعدة",
+   "depth": 1,
+   "volume": 1,
+   "source_ref": "2606-A-13900130-masarr-alshiah_split_035.htm",
+   "blocks": [
+    {
+     "type": "h",
+     "level": 2,
+     "text": "Dhu al-Qa'da"
+    },
+    {
+     "type": "p",
+     "text": "Dhu al-Qa'da is a sacred month, held in great reverence in the Age of Ignorance and in Islam."
+    },
+    {
+     "type": "p",
+     "text": "On the twenty-third day of it occurred the death of our master Abu al-Hasan 'Ali ibn Musa al-Rida (peace be upon them both), in Tus, in the land of Khurasan, in the year 203 AH, two hundred and three of the Hijra (1).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "The author said in al-Irshad, p. 304: \"He (peace be upon him) passed away in Tus, in the land of Khurasan, in Safar of the year two hundred and three, and he was then fifty-five years of age.\"\nAl-Shaykh al-Saduq narrated in 'Uyun al-Akhbar, 1:18 (Chapter 3, on the mention of the birth of al-Rida (peace be upon him), the first hadith), by his chain from Ghiyath ibn Asid, who said: \"I heard a group of the people of Medina say: al-Rida 'Ali ibn Musa (peace be upon him) was born in Medina on Thursday, the eleventh night remaining of Rabi' al-Awwal, in the year one hundred and fifty-three of the Hijra\" — up to their saying — \"and he was buried in the house of Humayd ibn Qahtaba al-Ta'i, in the dome in which Harun al-Rashid lies, beside him on the side toward the qibla, and that was in the month of Ramadan, on the ninth night remaining of it, on Friday, in the year two hundred and three...\" to the end of the hadith."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the twenty-fifth day of it the Ka'ba was sent down, and it was the first day on which mercy was sent down (2).",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "Al-Shaykh al-Kulayni narrated this in al-Kafi from al-Sadiq, al-Kazim, and al-Rida (peace be upon them) in several hadiths; see that in al-Kafi, vol. 4, pp. 148-150 (Chapter on recommended fasting), hadith no. 1-4, and al-Shaykh al-Saduq in Man la yahduruhu al-faqih, vol. 2, p. 54, hadith no. 239."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On it God (Most High) spread out the earth from beneath the Ka'ba, and it is a noble and mighty day: whoever fasts it, God the Generous writes for him the fast of sixty months, according to"
+    },
+    {
+     "type": "page",
+     "n": 34
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "what has come down in the report from the truthful ones (peace be upon them) (1).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "See what has previously been cited from the narration of al-Shaykh in al-Kafi, vol. 4, pp. 148-150 (Chapter on recommended fasting), and al-Shaykh al-Saduq in Thawab al-a'mal, p. 104, and Man la yahduruhu al-faqih, vol. 2, p. 54, hadith no. 238, by his chain from al-Hasan ibn 'Ali al-Washa' from al-Rida (peace be upon him)."
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 35
+    },
+    {
+     "type": "hr"
+    }
+   ]
+  },
+  {
+   "id": "ch-008",
+   "title": "ذو الحجة",
+   "depth": 1,
+   "volume": 1,
+   "source_ref": "2606-A-13900130-masarr-alshiah_split_037.htm",
+   "blocks": [
+    {
+     "type": "h",
+     "level": 2,
+     "text": "Dhu al-Hijja"
+    },
+    {
+     "type": "p",
+     "text": "Dhu al-Hijja is the greatest and most exalted of the sacred months. In it are the assumption of the ihram for the Hajj and the performance of its obligation, the Day of 'Arafa, and the Day of Sacrifice."
+    },
+    {
+     "type": "p",
+     "text": "On the first day of it, in the second year of the Hijra, the Messenger of God (may God bless him and his Household) married the Commander of the Faithful 'Ali ibn Abi Talib to the mistress of the women of the worlds, Fatima al-Zahra' al-Batul (peace be upon them both) (1).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "Al-Shaykh al-Tusi held this in Misbah al-mutahajjid, pp. 612-613.\nAl-Sayyid Ibn Tawus related in Iqbal al-a'mal from al-Shaykh al-Mufid in the book Hada'iq al-riyad, that he said: \"On the night of the twenty-first of Muharram, which was a Thursday night in the year three of the Hijra, the wedding procession of Fatima, the daughter of the Messenger of God (may God bless him and his Household), to the house of the Commander of the Faithful (peace be upon him) took place; fasting it is recommended in gratitude to God (Most High) for His granting success in uniting His Proof and His Chosen One.\"\nI say: See the footnote on the tenth day of Muharram and the middle of Rajab in this book."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the third day of it, in the year nine of the Hijra, Gabriel (peace be upon him) descended with the dismissal of Abu Bakr from conveying Surat Bara'a and with its delivery to the Commander of the Faithful (peace be upon him). That was thus a removal of Abu Bakr from heaven, and an appointment (2) of the Commander of the Faithful (peace be upon him) from heaven.",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "In manuscript copies (B) and (C): \"and a designation.\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the eighth day of it, which is the Day of Tarwiya, Muslim ibn 'Aqil (may God have mercy on him) appeared, calling to our master Abu 'Abd Allah al-Husayn (peace be upon him)."
+    },
+    {
+     "type": "p",
+     "text": "On this day, at the sun’s zenith, the one performing tamattu‘ with the ‘umra enters the state of consecration for the Hajj; but if the sun has passed its zenith and he has not circumambulated the House seven times and performed the shortening, then he has missed"
+    },
+    {
+     "type": "page",
+     "n": 36
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "the tamattu‘, according to most narrations."
+    },
+    {
+     "type": "p",
+     "text": "On the ninth day thereof, which is the Day of ‘Arafa, God — exalted be He — turned in repentance toward Adam (peace be upon him); on it Abraham the Friend (peace be upon him) was born; on it the repentance of David (peace be upon him) was sent down; on it Jesus son of Mary (peace be upon them) was born; and on it the supplicant (1) remains at the standing-place from after the afternoon prayer until sunset, according to what the practice of the Prophet (may God bless him and his Household) has established (2) (3).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "In the two manuscripts (B) and (C): \"supplication.\""
+      },
+      {
+       "ref": 2,
+       "text": "In the two manuscripts (B) and (C): \"came.\""
+      },
+      {
+       "ref": 3,
+       "text": "See what al-Shaykh al-Kulayni narrated in al-Kafi, vol. 4, p. 466, hadiths no. 1-2, and al-Shaykh al-Tusi in al-Tahdhib, vol. 5, p. 186, hadiths no. 618-619."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On it also it is recommended to visit al-Husayn ibn ‘Ali (peace be upon them) and to make oneself known at his shrine, (4) for one who is unable to be present at ‘Arafat.",
+     "footnotes": [
+      {
+       "ref": 4,
+       "text": "Not in manuscript (B)."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On it, it is also a practice for the people of the other cities to go out to the cemetery (.) and to gather there for supplication (5).",
+     "footnotes": [
+      {
+       "ref": 5,
+       "text": "(6) In the two manuscripts (B) and (C): \"and they gather there for supplication.\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On it Muslim ibn ‘Aqil (may God be pleased with him) was martyred (6).",
+     "footnotes": [
+      {
+       "ref": 6,
+       "text": "(7) What is between the brackets is omitted from manuscript (B)."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the tenth day thereof is the Feast of Sacrifice. Offering the sacrifice after the festival prayer is a practice for whoever is able to do so, or else slaughtering and giving the meat in alms to the poor and to those among the people of Islam who maintain a dignified bearing. The sacrificial offering on this day is for the people of Mina, and on the three days after it, which are the days"
+    },
+    {
+     "type": "page",
+     "n": 37
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "5- (6) In the two manuscripts (B) and (C): \"and they gather there for supplication.\""
+    },
+    {
+     "type": "p",
+     "text": "6- (7) What is between the brackets is omitted from manuscript (B)."
+    },
+    {
+     "type": "p",
+     "text": "of tashriq. It is not for the people of the other cities to extend the sacrificial offering beyond this day to other days."
+    },
+    {
+     "type": "p",
+     "text": "On it is the festival prayer, as we have explained. It is a practice on it to delay taking food until the prayer has been completed, and the time of the sacrificial offering becomes obligatory as we have made clear."
+    },
+    {
+     "type": "p",
+     "text": "On it the festival prayer is brought forward from the time at which it is prayed on the Day of Fast-Breaking, for the sake of the sacrificial offering, as we have described. The takbir is recited after the noon prayer on it, following ten prayers for the people of all the cities, and following fifteen prayers for the people of Mina, and this continues until the people depart."
+    },
+    {
+     "type": "p",
+     "text": "The explanation of the takbir on these days is that the worshipper says after every obligatory prayer: \"God is Most Great, God is Most Great, God is Most Great (1); there is no god but God, and God is Most Great; and praise be to God for what He has provided us of the grazing livestock.\" It is recommended on it for women and men to recite the takbir (2)."
+    },
+    {
+     "type": "p",
+     "text": "On the middle day thereof the siege against ‘Uthman ibn ‘Affan grew severe, and Talha and al-Zubayr, among the Emigrants and the Helpers, surrounded his house and demanded of him that he abdicate, a most insistent demand, so that he was thereby brought to the brink of destruction."
+    },
+    {
+     "type": "p",
+     "text": "On the eighteenth day thereof, in the year ten of the Hijra, the Messenger of God (may God bless him and his Household) bound the covenant of the Imamate for our master the Commander of the Faithful, ‘Ali ibn Abi Talib, upon the necks of the entire community. That was at Ghadir Khumm, on his return from the Farewell Pilgrimage, when he gathered the people, addressed them, exhorted them, and announced to them his own passing (peace be upon him); then he made them affirm the obligation of obeying him, in accordance with what the Holy Qur'an had revealed (1), and he said to them thereafter:",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "(3) In the two manuscripts (B) and (C): \"pronounced.\""
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 38
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "1- (3) In the two manuscripts (B) and (C): \"pronounced.\""
+    },
+    {
+     "type": "p",
+     "text": "\"Whosoever’s master I am, ‘Ali is his master. O God, befriend whoever befriends him, be hostile to whoever is hostile to him, support whoever supports him, and forsake whoever forsakes him.\" Then he came down and commanded all the people to give him the salutation of the Commander of the Faithful, in congratulation for his station. The first to congratulate him on that was ‘Umar ibn al-Khattab, who said to him: \"Bravo, bravo, O son of Abi Talib! You have become my master and the master of every believing man and believing woman (1).\"",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "Narrated by al-Shaykh al-Saduq in his Amali, 12: hadith no. 2, and al-Khatib al-Baghdadi, 8: 290, with their chains from Abu Hurayra; see."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On that day Hassan ibn Thabit recited verses:"
+    },
+    {
+     "type": "p",
+     "text": "On the day of Ghadir their Prophet called out to them at Khumm; so hear the Messenger calling. He said: “ ‘Ali is your master and your guardian.” So they said, and they showed no hostility there: “Your God is our Master, and You are our Prophet, and in the matter of guardianship we shall not be disobedient to You.” So he said to him: “Rise, O ‘Ali, for I have been pleased to make you after me an Imam and a guide. So whosoever’s master I am, ‘Ali is his commander; therefore be to him supporters of true loyalty.” There he prayed: “O God, befriend his friend, and be against him who is hostile to ‘Ali (2).” And there was revealed unto the Prophet (may God bless him and his Household), upon the conclusion of his speech, at that very moment, the verse:",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "Not in the two manuscripts (B) and (C); and in them is the wording: verses congratulating him on the Imamate, and after it the poets said."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "“This day I have perfected for you your religion, and completed My favour upon you, and have approved for you Islam as a religion” (3).",
+     "footnotes": [
+      {
+       "ref": 3,
+       "text": "Al-Ma’idah, verse 3."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And this is a day of great festival, by reason of what God (Most High) made manifest of His proof, made clear of the succession of the executor of His Prophet, and made binding of the covenant upon the necks of His creatures."
+    },
+    {
+     "type": "p",
+     "text": "It is recommended to fast it in gratitude to God (Most High) for the great bounty therein, and it is recommended"
+    },
+    {
+     "type": "page",
+     "n": 39
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "that one pray in it, before noon, two units of prayer by which the servant draws near voluntarily; then he praises God (Most High) after them, gives thanks to Him, and invokes blessings upon Muhammad and his Household. Almsgiving on it is multiplied, and bringing joy on it to the people of faith effaces burdens of sin."
+    },
+    {
+     "type": "p",
+     "text": "On this very day, in the year (34) thirty-four of the Hijra, 'Uthman ibn 'Affan was killed (1). He was eighty-two years old on that day. He was brought out of the house and cast onto one of the rubbish heaps of Medina, with no one daring to bury him for fear of the Muhajirun and the Ansar, until a stratagem was employed for him (2) after three days, whereupon he was taken secretly and buried in Hashsh Kawkab, which had been a cemetery (3) of the Jews in Medina. Then, when Mu'awiya ibn Abi Sufyan assumed authority, he joined it to the cemeteries of the Muslims (4).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "Al-Tabari mentioned in his Tarikh 4:416 several opinions regarding the day and year of 'Uthman's killing, among them what he narrated from 'Amir al-Sha'bi, who said: \"He was killed on the morning of the eighteenth night remaining of Dhu al-Hijja, in the twenty-fifth year after the death of the Messenger of God (may God bless him and his Household).\""
+      },
+      {
+       "ref": 2,
+       "text": "In B and J: \"for his burial.\""
+      },
+      {
+       "ref": 3,
+       "text": "In B and J: \"a cemetery that had been.\""
+      },
+      {
+       "ref": 4,
+       "text": "Ibn Sa'd said in his Tabaqat 3/77: \"So it is today the cemetery of Banu Umayya.\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On this very day, the people pledged allegiance to the Commander of the Faithful 'Ali ibn Abi Talib (peace be upon him) after 'Uthman, authority returned to him outwardly and inwardly, and all agreed upon him willingly and by choice (5).",
+     "footnotes": [
+      {
+       "ref": 5,
+       "text": "In manuscripts (B) and (J): \"and by choice.\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On this day, Musa ibn 'Imran prevailed over the sorcerers, and God (Most High) put Pharaoh and his soldiers from among the people of unbelief and misguidance to shame."
+    },
+    {
+     "type": "p",
+     "text": "On this day (6), God (Most High) delivered Ibrahim the Friend (peace be upon him) from",
+     "footnotes": [
+      {
+       "ref": 6,
+       "text": "In manuscripts (B) and (J): \"And on it.\""
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 40
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "the fire, and made it coolness and safety for him, as the Holy Qur'an has declared."
+    },
+    {
+     "type": "p",
+     "text": "On it, Musa appointed Yusha' ibn Nun as his executor, and declared his excellence before the heads of the witnesses."
+    },
+    {
+     "type": "p",
+     "text": "On it, 'Isa ibn Maryam (1) (peace be upon him) made manifest his executor Sham'un al-Safa.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "What is between the brackets is missing from the relied-upon copy."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On it, Sulayman ibn Dawud (peace be upon him) called all his subjects to witness the appointment of Asif ibn Barkhiya, his executor, as successor, and indicated his excellence by signs and clear proofs; and it is a great day, abundant in blessings."
+    },
+    {
+     "type": "p",
+     "text": "On the twenty-fourth day of it, the Messenger of God (may God bless him and his Household) performed the mutual imprecation (mubahala) with the Christians of Najran, taking with him the Commander of the Faithful, Fatima, al-Hasan, and al-Husayn (peace be upon them), and the mention of the mutual imprecation with him, his wife, and his two sons came in the decisive exposition (2).",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "An allusion to the saying of God (Most High) in Surat Al 'Imran, 61: * (Then whoever disputes with you concerning him after what has come to you of knowledge, say: Come, let us call our sons and your sons, our women and your women, ourselves and yourselves, then let us pray earnestly and invoke the curse of God upon the liars) *."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On it, the Commander of the Faithful (may God's blessings be upon him) gave his ring in alms (3), and the verse concerning his authority (wilaya) was revealed in (4) the Holy Qur'an (5).",
+     "footnotes": [
+      {
+       "ref": 3,
+       "text": "In \"B\": \"his ring while he was bowing.\""
+      },
+      {
+       "ref": 4,
+       "text": "In manuscripts (B) and (J): \"verses of.\""
+      },
+      {
+       "ref": 5,
+       "text": "An allusion to the saying of God (Most High) in Surat al-Ma'ida, 55: * (Your guardian is only God, His Messenger, and those who believe, who establish the prayer and give the alms while bowing) *."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the twenty-fifth night of it, the Commander of the Faithful, Fatima, al-Hasan, and al-Husayn (peace be upon them) gave alms to the needy, the orphan, and the captive with three"
+    },
+    {
+     "type": "page",
+     "n": 41
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "loaves of barley that were their sustenance, preferring them over themselves, and they continued (1) the fast.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "In manuscripts (B) and (J): \"that were their sustenance of barley, and they preferred them over themselves, and the two of them continued the fast.\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the twenty-fifth day of it, there was revealed concerning the Commander of the Faithful, Fatima, al-Hasan, and al-Husayn (peace be upon them) (2) \"Has there come upon man\" (3).",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "In \"B\" there is added: \"Surat.\""
+      },
+      {
+       "ref": 3,
+       "text": "Surah (76)."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the twenty-sixth day of it, in the year (23) twenty-three (4) of the Hijra, 'Umar ibn al-Khattab was stabbed (5). And on the twenty-seventh day of it, in the year 212 AH, two hundred and twelve (6) of the Hijra, was the birth of our master Abu al-Hasan 'Ali ibn Muhammad al-'Askari (peace be upon them both) (7).",
+     "footnotes": [
+      {
+       "ref": 4,
+       "text": "What is between the brackets is missing from \"B\"."
+      },
+      {
+       "ref": 5,
+       "text": "Al-Tabari narrated in his Tarikh 4:193 from Isma'il ibn Muhammad ibn Sa'd, who said: \"'Umar was stabbed on Wednesday, when four nights remained of Dhu al-Hijja in the year twenty-three, and he was buried on Sunday morning, at the new moon of Muharram.\""
+      },
+      {
+       "ref": 6,
+       "text": "In manuscripts (B) and (J): \"twelve and two hundred.\""
+      },
+      {
+       "ref": 7,
+       "text": "I say: The author (may his secret be sanctified) mentioned in the book al-Ansab from al-Muqni'a, p. 74: (His birth (peace be upon him) was in the middle of Dhu al-Hijja). He also mentioned in his Irshad, p. 327, (al-Ansab), that he was born (peace be upon him) — his birth was in Surba, the city of the Messenger, in the middle of Dhu al-Hijja in the year two hundred and twelve."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the twenty-ninth day of it, in the year (23) twenty-three of the Hijra, 'Umar ibn al-Khattab died."
+    },
+    {
+     "type": "p",
+     "text": "* * *"
+    },
+    {
+     "type": "page",
+     "n": 42
+    },
+    {
+     "type": "hr"
+    }
+   ]
+  },
+  {
+   "id": "ch-009",
+   "title": "شهر المحرم",
+   "depth": 1,
+   "volume": 1,
+   "source_ref": "2606-A-13900130-masarr-alshiah_split_044.htm",
+   "blocks": [
+    {
+     "type": "h",
+     "level": 2,
+     "text": "The Month of Muharram"
+    },
+    {
+     "type": "p",
+     "text": "The month of Muharram is a sacred month; the Age of Ignorance used to venerate it, and that was confirmed in Islam."
+    },
+    {
+     "type": "p",
+     "text": "On the first day of it, God (Most High) answered the supplication of Zakariyya (peace be upon him)."
+    },
+    {
+     "type": "p",
+     "text": "On the third day of it was the deliverance of Yusuf (peace be upon him) from the pit into which his brothers had cast him, according to what has come in the reports (1) and as the Holy Qur'an has declared (2).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "See Tafsir 'Ali ibn Ibrahim al-Qummi, 1:340, and Tafsir al-'Ayyashi, vol. 2, p. 170."
+      },
+      {
+       "ref": 2,
+       "text": "Not in \"B\". It is an allusion to the saying of God (Most High) in Surat Yusuf, 10 and 15: * (A speaker among them said: \"Do not kill Yusuf, but cast him into the bottom of the pit; some travelers will pick him up, if you are to do anything\") * and His saying: * (So when they went away with him and resolved to put him into the bottom of the pit) *."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the fifth day of it was the crossing of Musa ibn 'Imran (peace be upon him) through the sea."
+    },
+    {
+     "type": "p",
+     "text": "On the seventh day of it, God spoke to Musa ibn 'Imran directly on Mount Tur Sinai."
+    },
+    {
+     "type": "p",
+     "text": "On the ninth day thereof, God (Most High) brought Jonah (peace be upon him) (3) forth from the belly of the whale and delivered him.",
+     "footnotes": [
+      {
+       "ref": 3,
+       "text": "In the two manuscripts (B) and (C): \"Jonah son of Mattā.\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the tenth day thereof was the martyrdom of our master Abū ʿAbd Allāh al-Ḥusayn (peace be upon him) (4) in the year (61) sixty-one of the Hijra; it is a day on which the sorrows of the Family of Muḥammad (peace be upon them) and their Shīʿa are renewed. Narrations have come down from the two Ṣādiqayn (peace be upon them) enjoining the avoidance of pleasures, the observance of the customs of mourning, and abstention from",
+     "footnotes": [
+      {
+       "ref": 4,
+       "text": "In the two manuscripts (B) and (C): \"al-Ḥusayn ibn ʿAlī (peace be upon them both).\""
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 43
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "food and drink until the sun passes the meridian, and then to take nourishment with what those afflicted by calamities take as nourishment, such as milk and the like, to the exclusion of delicious (1) foods and drink (2).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "In the two manuscripts (B) and (C): \"al-ladhīdh.\""
+      },
+      {
+       "ref": 2,
+       "text": "See what al-Shaykh al-Ṣadūq narrated in al-Faqīh, 2:184, hadith no. 828–829, and al-Shaykh al-Ṭūsī in al-Tahdhīb, vol. 6, pp. 76–77, hadith no. 151–152."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It is recommended on this day to visit the shrines, and to offer therein (3) abundant blessings upon Muḥammad and his Household (peace be upon them), and to implore God (Most High) to curse their enemies.",
+     "footnotes": [
+      {
+       "ref": 3,
+       "text": "Not in the two manuscripts (B) and (C)."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And it has been narrated that whoever visits al-Ḥusayn (peace be upon him) on the day of ʿĀshūrāʾ, it is as though he has visited God (Most High) upon His Throne (4).",
+     "footnotes": [
+      {
+       "ref": 4,
+       "text": "Ibn Qūlawayh narrated it in Kāmil al-Ziyārāt: 174, and al-Shaykh al-Ṭūsī in Miṣbāḥ al-Mutahajjid: 713, to similar effect."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And it has been narrated that whoever visits him (peace be upon him) and spends the night of ʿĀshūrāʾ at his side until morning, God (Most High) shall resurrect him stained with the blood of al-Ḥusayn (peace be upon him), among the company of the martyrs who were with him (peace be upon him) (5).",
+     "footnotes": [
+      {
+       "ref": 5,
+       "text": "Kāmil al-Ziyārāt: 173–174, and Miṣbāḥ al-Mutahajjid: 713, to similar effect."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And it has been narrated that whoever visits him on this day, God forgives him what has preceded of his sins and what has been deferred (6).",
+     "footnotes": [
+      {
+       "ref": 6,
+       "text": "Kāmil al-Ziyārāt: 174."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And it has been narrated: whoever wishes to discharge the right of the Messenger of God (may God bless him and his Household), and the right of the Commander of the Faithful, Fāṭima, and al-Ḥasan (peace be upon them), let him visit al-Ḥusayn (peace be upon him)"
+    },
+    {
+     "type": "page",
+     "n": 44
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "on the day of ʿĀshūrāʾ (1).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "There is an addition in manuscript (C): \"And on the night of the twenty-first, in the year three of the Hijra, was the conveyance of Fāṭima to the Commander of the Faithful (peace be upon him) and her wedding to him, and she was then sixteen years old; and it has been narrated: nine years.\"\nI say: And this is his statement in his book Ḥadāʾiq al-Riyāḍ; see what has been mentioned above in the margin of the first day of Dhū al-Ḥijja."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the seventeenth day thereof, the Companions of the Elephant departed from Mecca, punishment having already descended upon them (2).",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "In the two manuscripts (B) and (C): \"Abū Muḥammad ʿAlī ibn al-Ḥusayn Zayn al-ʿĀbidīn.\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the twenty-fifth day thereof, in the year (94) ninety-four, was the passing of Zayn al-ʿĀbidīn ʿAlī ibn al-Ḥusayn (3) (peace be upon them both).",
+     "footnotes": [
+      {
+       "ref": 3,
+       "text": "The author, may his secret be sanctified, said in al-Irshād: 254, and in Kitāb al-Ansāb from Kitāb al-Muqniʿa: 74: (He (peace be upon him) passed away in the year ninety-five, and he was then fifty-seven years old)."
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 45
+    },
+    {
+     "type": "hr"
+    }
+   ]
+  },
+  {
+   "id": "ch-010",
+   "title": "صفر",
+   "depth": 1,
+   "volume": 1,
+   "source_ref": "2606-A-13900130-masarr-alshiah_split_047.htm",
+   "blocks": [
+    {
+     "type": "h",
+     "level": 2,
+     "text": "Ṣafar"
+    },
+    {
+     "type": "p",
+     "text": "Ṣafar. On the first day thereof, in the year 121 AH, one hundred and twenty-one, was the martyrdom of Zayd ibn ʿAlī ibn al-Ḥusayn (peace be upon them both), and it is a day on which the sorrows of the Family of Muḥammad (peace be upon them) are renewed."
+    },
+    {
+     "type": "p",
+     "text": "On the third day thereof, in the year (64) sixty-four of the Hijra, Muslim ibn ʿUqba burned the coverings of the Kaʿba and struck its walls with fire, so that they cracked. ʿAbd Allāh ibn al-Zubayr was then fortified within it, and Ibn ʿUqba was on that day fighting him on behalf of Yazīd ibn Muʿāwiya ibn Abī Sufyān."
+    },
+    {
+     "type": "p",
+     "text": "On the twentieth day thereof was the return of the household of our master and our patron Abū ʿAbd Allāh (peace be upon him) from Syria to the city of the Messenger of God (may God bless him and his Household). This is the day on which Jābir ibn ʿAbd Allāh ibn Ḥazām (1) al-Anṣārī—the Companion of the Messenger of God (may God bless him and his Household), may God (Most High) be pleased with him—arrived from Medina to Karbalāʾ to visit the grave of our master Abū ʿAbd Allāh (2) (peace be upon him), and he was the first of the people to visit him (3).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "Not in \"B\"."
+      },
+      {
+       "ref": 2,
+       "text": "In the two manuscripts (B) and (C): \"Abū ʿAbd Allāh al-Ḥusayn.\""
+      },
+      {
+       "ref": 3,
+       "text": "In the two manuscripts (B) and (C): \"the Muslims.\" And there is an addition in \"C\": \"And it is recommended to visit him (peace be upon him).\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the night when two nights remained thereof, in the year (11) eleven (4) of the Hijra, was the passing of",
+     "footnotes": [
+      {
+       "ref": 4,
+       "text": "In (C): \"the year ten.\"\nI say: And this was stated by Ibn Abī al-Thalj al-Baghdādī in Tārīkh al-Aʾimma: 4, by the author in Kitāb al-Ansāb from al-Muqniʿa: 71, and by al-Shaykh al-Ṭūsī in al-Tahdhīb, vol. 6, p. 2.\nAs for the statement of the author in al-Irshād: 101, it is the year eleven of his (may God bless him and his Household) Hijra, and this is the view of most historians; so take note."
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 46
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "our master the Messenger of God (may God bless him and his Household)."
+    },
+    {
+     "type": "p",
+     "text": "On the same day, in the year (50) fifty of the Hijra, was the passing of our master Abū Muḥammad al-Ḥasan ibn ʿAlī ibn Abī Ṭālib (peace be upon them both)."
+    },
+    {
+     "type": "p",
+     "text": "* * *"
+    },
+    {
+     "type": "page",
+     "n": 47
+    }
+   ]
+  },
+  {
+   "id": "ch-011",
+   "title": "شهر ربيع الأول",
+   "depth": 1,
+   "volume": 1,
+   "source_ref": "2606-A-13900130-masarr-alshiah_split_049.htm",
+   "blocks": [
+    {
+     "type": "h",
+     "level": 2,
+     "text": "The Month of Rabīʿ al-Awwal"
+    },
+    {
+     "type": "p",
+     "text": "The Month of Rabīʿ al-Awwal. On the first night thereof, the Messenger of God (may God bless him and his Household) emigrated from Mecca to Medina in the year (13) thirteen of his mission, and it was a Thursday night."
+    },
+    {
+     "type": "p",
+     "text": "In it was the night-lodging of the Commander of the Faithful, ʿAlī ibn Abī Ṭālib (peace be upon him), upon the bed of the Messenger of God (may God bless him and his Household), and his preferring him over his own self, until he (peace be upon him) escaped from his enemy. Thereby the Commander of the Faithful (peace be upon him) attained the honour of this world and the religion, and God (Most High) sent down His praise of him for that in the Manifest Qur'an (1). It is a night in which there is immense pride for the master (2) of the believers, in that which entails (3) the joy of his sincere friends.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "An allusion to the saying of God (Most High) in Sūrat al-Baqarah, verse 207: *“And among mankind is he who sells himself, seeking the pleasure of God...”*"
+      },
+      {
+       "ref": 2,
+       "text": "In the two manuscript copies (B) and (C): “for our master, the Commander.”"
+      },
+      {
+       "ref": 3,
+       "text": "In the two manuscript copies (B) and (C): “and in it is entailed.”"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the morning of this night the polytheists came to the door of the cave at the height of day in search of the Prophet (may God bless him and his Household), but God (Most High) concealed him from them. Abū Bakr ibn Abī Quḥāfa—who was with him in the cave—was distressed at their coming to its door, and thought that they would overtake him; so he grieved and was overcome with agitation. But the Prophet (may God bless him and his Household) calmed him, treated him gently, and strengthened his spirit with what he had promised him of deliverance from them and of the completion of the Hijra for him."
+    },
+    {
+     "type": "p",
+     "text": "On this day the joy of the Shīʿa is renewed at the deliverance of the Messenger of God (may God bless him and his Household) from his enemies, at what God (Most High) manifested of His signs, and at the victory with which He supported him. It is a day of grief for the Nāṣibiyya, in their following of Abū Bakr in that, and in their avoidance of joy or"
+    },
+    {
+     "type": "page",
+     "n": 48
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "the lessening (1) of their griefs.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "In the two manuscript copies (B) and (C): “at the time of.”"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the fourth night of it was the departure of the Prophet (may God bless him and his Household) from the cave, heading toward Medina. The Prophet (may God bless him and his Household) remained in the cave—which is in a great mountain outside Mecca, not far from it, called Thawr—for three days and three nights, and he set out from it and reached Medina on Monday, the twelfth of Rabīʿ al-Awwal, at the time of the sun’s decline (2).",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "In (B): “the twelfth of the month”; and in (C): “the twelfth of the month of Rabīʿ al-Awwal, at the time of the sun’s decline.”"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the fourth day (3) of it, in the year 260 AH, two hundred and sixty, occurred the passing of our master Abū Muḥammad al-Ḥasan ibn ʿAlī ibn Muḥammad ibn ʿAlī al-Riḍā (peace be upon them) (4), and the passing of the Imamate to the One who shall rise in truth (peace be upon him).",
+     "footnotes": [
+      {
+       "ref": 3,
+       "text": "So it is in all the relied-upon copies. In al-Irshād, p. 335; Kitāb al-Ansāb in al-Muqniʿa, p. 74; and al-Tahdhīb, vol. 6, p. 92, it is stated that he (peace be upon him) passed away on Friday, when eight nights had elapsed from the month of Rabīʿ al-Awwal."
+      },
+      {
+       "ref": 4,
+       "text": "In the two manuscript copies (B) and (C) it is added: “And he was on that day twenty-eight years of age.”"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the tenth day of it the Prophet (may God bless him and his Household) married Khadīja bint Khuwaylid, the Mother of the Believers (may God be pleased with her), when he was twenty-five years from his birth, and she was on that day forty years of age."
+    },
+    {
+     "type": "p",
+     "text": "On the same day, when he was eight years from his birth, occurred the passing of his grandfather ʿAbd al-Muṭṭalib (may God be pleased with him), and that was in the eighth year after the Year of the Elephant."
+    },
+    {
+     "type": "p",
+     "text": "On the twelfth day of it was the arrival of the Prophet (may God bless him and his Household) in Medina at the time of the sun’s decline."
+    },
+    {
+     "type": "page",
+     "n": 49
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "On the same day in the year 132 AH, one hundred and thirty-two from the Hijra, was the end of the rule of the Banū Marwān (1).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "This is the statement of al-Wāqidī, as in the History of al-Ṭabarī, 7:420."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the fourteenth day of it, in the year sixty-four of the Hijra, (2) was the destruction of the accursed heretic Yazīd ibn Muʿāwiya ibn Abī Sufyān—may God redouble upon him the painful chastisement. His age on that day was thirty-eight years (3), and it is a day on which the joy of the believers is renewed.",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "What is between the brackets is omitted from copy (C)."
+      },
+      {
+       "ref": 3,
+       "text": "This is also stated by al-Ṭabarī in his History, 5:499."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the seventeenth day of it (4) was the birth of our master, the Messenger of God (may God bless him and his Household), at the break of dawn on Friday in the Year of the Elephant. It is a noble day, of great blessing, and the righteous among the family of Muḥammad (peace be upon them) have never ceased, from ancient times, to venerate it, to acknowledge its right, to observe its sanctity, and to devote themselves voluntarily to fasting on it.",
+     "footnotes": [
+      {
+       "ref": 4,
+       "text": "In the two manuscript copies (B) and (C): “And on the seventeenth day of it was.”"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And it has been narrated from the Imams of guidance (peace be upon them) that they said: “Whoever fasts on the seventeenth day of the month of Rabīʿ al-Awwal—which is the birthday of our master, the Messenger of God (may God bless him and his Household)—God, glory be to Him, shall write for him the fast of a year (5).”",
+     "footnotes": [
+      {
+       "ref": 5,
+       "text": "Shaykh al-Muṣannif, may his soul be sanctified, said in al-Muqniʿa, p. 59 (Chapter on the Fasting of the Four Days in the Year): “A report has come down from the truthful ones (peace be upon them) concerning the merit of fasting four days in the year. The first of these days is the seventeenth of Rabīʿ al-Awwal, which is the day on which the Prophet (may God bless him and his Household) was born; whoever fasts it, God shall write for him the fast of sixty years.” To the end of the report."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It is recommended on it to give alms, to attend the visitation of the shrines (6), and to devote oneself voluntarily",
+     "footnotes": [
+      {
+       "ref": 6,
+       "text": "In the two manuscript copies (B) and (C): “and the visitation of the shrines”; and in some copies: “to give attention to the visitation of the shrines.”"
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 50
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "to good works and to bringing joy to the people of faith (1).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "In the two manuscript copies (B) and (C): “joy to its people.” In some copies: “And on this day, which is the fourteenth of Rabīʿ al-Awwal, in the year four hundred and seven, the shrine of our master al-Ḥusayn (peace be upon him) was burned.” Also in some copies: “And on the like of this day (which is the seventh of Rabīʿ al-Awwal) was the birth of our master Abū ʿAbd Allāh Jaʿfar al-Ṣādiq (peace be upon him) in Medina, on Monday, in the year eighty-three of the Hijra, and it is a noble day of great blessing.”"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "* * *"
+    },
+    {
+     "type": "page",
+     "n": 51
+    },
+    {
+     "type": "hr"
+    }
+   ]
+  },
+  {
+   "id": "ch-012",
+   "title": "شهر ربيع الآخر",
+   "depth": 1,
+   "volume": 1,
+   "source_ref": "2606-A-13900130-masarr-alshiah_split_053.htm",
+   "blocks": [
+    {
+     "type": "h",
+     "level": 2,
+     "text": "The Month of Rabīʿ al-Ākhir"
+    },
+    {
+     "type": "p",
+     "text": "The month of Rabī‘ al-Ākhir, the tenth day of it in the year 232 AH, two hundred and thirty-two of the Hijra, was the birth of our master Abū Muḥammad al-Ḥasan ibn ʿAlī ibn Muḥammad ibn ʿAlī al-Riḍā (1) (may the blessings of God be upon them all), (2), and it is a noble day, of great blessing.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "It has been narrated from Abū Ja‘far al-Ṭabarī in Dalā’il al-Imāmah: 223, with his chain, from Abū Muḥammad al-Ḥasan ibn ʿAlī al-ʿAskarī (peace be upon them both), who said: ‘My birth was in Rabī‘ al-Ākhir of the year two hundred and thirty-two in Medina.’"
+      },
+      {
+       "ref": 2,
+       "text": "In “b”: (peace be upon them)."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And on the twelfth day of it, in the first year of the Hijra, the obligation of the prayers of residence and of travel was established."
+    },
+    {
+     "type": "page",
+     "n": 52
+    },
+    {
+     "type": "hr"
+    }
+   ]
+  },
+  {
+   "id": "ch-013",
+   "title": "شهر جمادي الأولي",
+   "depth": 1,
+   "volume": 1,
+   "source_ref": "2606-A-13900130-masarr-alshiah_split_054.htm",
+   "blocks": [
+    {
+     "type": "h",
+     "level": 2,
+     "text": "The month of Jumādā al-Ūlā"
+    },
+    {
+     "type": "p",
+     "text": "The month of Jumādā al-Ūlā, on (1) its middle day in the year (38), thirty-eight (2) of the Hijra, was the birth of our master Abū Muḥammad ʿAlī ibn al-Ḥusayn Zayn al-ʿĀbidīn (peace be upon him and his forefathers), and it is a noble day, and it is recommended therein to fast and to perform supererogatory acts of goodness.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "In “b”: “on the day of”."
+      },
+      {
+       "ref": 2,
+       "text": "Thus it is in all copies, and this is also his statement in al-Irshād: 253, and it is the statement of Ibn Abī al-Thalj al-Baghdādī in Tārīkh al-A’immah: 9, and Sibt Ibn al-Jawzī in Tadhkirat al-Khawāṣṣ: 291, and al-Ṭabarī in Dalā’il al-Imāmah: 80, and al-Ṭabarsī in Tāj al-Mawālīd: 112, and others. Shaykh Raḍī al-Dīn ʿAlī ibn Yūsuf ibn al-Muṭahhar al-Ḥillī related in al-ʿAdad al-qawiyyah: 9a from the history of Shaykh al-Mufīd that he (peace be upon him) was born in the middle of Jumādā al-Ūlā of the year thirty-six of the Hijra, then he mentioned something similar to what preceded. And Sayyid Ibn Ṭāwūs also related in Iqbāl al-a‘māl: 621 from the author — may God have mercy on him — in his book Ḥadā’iq al-riyāḍ wa-zuhrah al-murṭāḍ that he said: ‘In the middle of Jumādā al-Ūlā of the year thirty-six of the Hijra was the birth of our master ʿAlī ibn al-Ḥusayn…’ up to the end of what was mentioned earlier."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And on the twentieth day of it in the year thirty-six (3), the conquest of Basra took place, and the descent of victory from God the Generous upon the Commander of the Faithful (peace be upon him).",
+     "footnotes": [
+      {
+       "ref": 3,
+       "text": "In the two manuscripts (b) and (j): ‘And on that very day of this year.’ And Shaykh ʿAlī ibn Yūsuf al-Muṭahhar al-Ḥillī related in al-ʿAdad al-qawiyyah: 8b from the history of al-Mufīd, in his wording: ‘In the middle of Jumādā al-Ūlā of the year thirty-six of the Hijra was the conquest of Basra…’ and he mentioned something similar to what preceded. And al-Ṭabarī said in his Tārīkh 4: 534: ‘And the battle was on Thursday, ten nights remaining of Jumādā al-Ākhirah of the year thirty-six, according to the statement of al-Wāqidī.’"
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 53
+    },
+    {
+     "type": "hr"
+    }
+   ]
+  },
+  {
+   "id": "ch-014",
+   "title": "شهر جمادي الآخرة",
+   "depth": 1,
+   "volume": 1,
+   "source_ref": "2606-A-13900130-masarr-alshiah_split_055.htm",
+   "blocks": [
+    {
+     "type": "h",
+     "level": 2,
+     "text": "The month of Jumādā al-Ākhirah"
+    },
+    {
+     "type": "p",
+     "text": "The month of Jumādā al-Ākhirah, the third day of it in the year (11), eleven (1) of the Hijra, was the passing of the Lady (2) Fāṭimah, daughter of the Messenger of God (may God bless him and his Household), and it is a day on which the sorrows of the people of faith (3) are renewed.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "Not in ‘b’."
+      },
+      {
+       "ref": 2,
+       "text": "Added in the two manuscripts (b) and (j): ‘al-Zahrāʾ al-Batūl.’"
+      },
+      {
+       "ref": 3,
+       "text": "In the two manuscripts (b) and (j): ‘the believers.’ * ‘three’—thus it is in some copies."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And in the middle of it in the year seventy-six of the Hijra was the killing of ʿAbd Allāh ibn al-Zubayr ibn al-ʿAwwām, and he was on that day seventy-three years old."
+    },
+    {
+     "type": "p",
+     "text": "And on the twentieth day of it in the year (2), two of the Mission, was the birth of the Lady (4) al-Zahrāʾ Fāṭimah, daughter of the Messenger of God (peace be upon them both) (5), and it is a noble day on which the joy of the believers is renewed, and it is recommended therein to perform supererogatory acts of goodness and to give charity to the poor.",
+     "footnotes": [
+      {
+       "ref": 4,
+       "text": "In the two manuscripts (b) and (j): ‘our mistress’."
+      },
+      {
+       "ref": 5,
+       "text": "Ibn Abī al-Thalj al-Baghdādī mentioned that in Tārīkh al-A’immah wa-mawālīdihim: 6. And al-Ṭabarī narrated in Dalā’il al-Imāmah: 10 and 45, with his chain, from Abū ʿAbd Allāh Ja‘far ibn Muḥammad (peace be upon him) who said: ‘Fāṭimah was born in Jumādā al-Ākhirah on the twentieth day of it — until he said — and she passed away in Jumādā al-Ākhir on Tuesday, three nights remaining of it, in the year eleven of the Hijra.’"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And on the twenty-seventh day of it in the year (13), thirteen of the Hijra"
+    },
+    {
+     "type": "page",
+     "n": 54
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "There was the death of Abū Bakr ʿAtīq (1) ibn Abī Quḥāfah and the assumption of office by ʿUmar ibn al-Khaṭṭāb in his place by his designation (2).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "Not in the two manuscripts (b) and (j)."
+      },
+      {
+       "ref": 2,
+       "text": "In the two manuscripts (b) and (j): ‘and his placing him in his place by his designation of him and his bequest of the command to him.’"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "* * *"
+    },
+    {
+     "type": "page",
+     "n": 55
+    },
+    {
+     "type": "hr"
+    }
+   ]
+  },
+  {
+   "id": "ch-015",
+   "title": "شهر رجب",
+   "depth": 1,
+   "volume": 1,
+   "source_ref": "2606-A-13900130-masarr-alshiah_split_057.htm",
+   "blocks": [
+    {
+     "type": "h",
+     "level": 2,
+     "text": "The month of Rajab"
+    },
+    {
+     "type": "p",
+     "text": "The month of Rajab is the last of the sacred months of the year in the order which we have mentioned, and we have made clear that the first of them is the month of Ramaḍān. It is a month of great blessing, noble; the Age of Ignorance used not to cease to venerate it before the advent of Islam, then its nobility and greatness were confirmed in the law of the Prophet (may God bless him and his Household). It is the Deaf Month (al-Shahr al-Asamm); it was named thus because the Arabs did not raid (1) in it, nor did they regard war and the shedding of blood [as lawful], and there was heard in it no clashing of weapons, nor neighing of horses, nor voices of men in meeting and gathering.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "In the two manuscripts (b) and (j): ‘raid’."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Fasting in it is recommended; for it has been narrated from the Commander of the Faithful (peace be upon him) that he used to fast in it and would say: ‘Rajab is my month, Sha‘bān is the month of the Messenger of God (may God bless him and his Household), and the month of Ramaḍān is the month of God (Mighty and Majestic) (2).’",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "Shaykh al-Ṭūsī related it in Miṣbāḥ al-mutahajjid: 734. And the author — may his secret be sanctified — said in al-Muqniʿah: 59: ‘And the Commander of the Faithful (peace be upon him) said: the month of Ramaḍān is the month of God, the month of Sha‘bān is the month of the Messenger of God, and Rajab is my month.’"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The first day of it was the birth of our master and our lord Abū Ja‘far Muḥammad ibn ʿAlī al-Bāqir (peace be upon him) (3).",
+     "footnotes": [
+      {
+       "ref": 3,
+       "text": "Abū Ja‘far al-Ṭabarī narrated that in Dalā’il al-Imāmah: 90, from Abū Muḥammad al-Ḥasan ibn ʿAlī al-Thānī (peace be upon him), where he said: ‘Abū Ja‘far Muḥammad al-Bāqir was born in Medina on Friday, the first of Rajab, in the year fifty-seven of the Hijra.’"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Jabir al-Ju'fi narrated, saying: al-Baqir, Abu Ja'far Muhammad ibn 'Ali (peace be upon him"
+    },
+    {
+     "type": "page",
+     "n": 56
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": ") was born on Friday, the first of Rajab, in the year (57) fifty-seven of the Hijra (1)."
+    },
+    {
+     "type": "p",
+     "text": "And it has been narrated that whoever fasts seven consecutive days from its beginning, seven gates of the Fire are closed before him; if he fasts eight days, eight gates of the Gardens are opened for him; if he fasts fifteen days of it, his request is granted; and if he fasts the entire month, God the Generous frees his neck from the Fire, grants him the needs of this world and the Hereafter, and records him among the truthful and the martyrs (2). This is if the person is a believer who avoids the ruinous major sins, as God, Mighty is His Name, has said: * (God accepts only from the God-fearing) * (1).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "(3) al-Ma'ida: 27.\n(,) al-Tusi said in Misbah al-Mutahajjid: 735 (and it has been narrated from them (peace be upon them) that the 'umra in Rajab follows the hajj)."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "For the 'umra in it there is great merit, which has been conveyed in the reports (4). It is recommended in it to visit our master Abu 'Abd Allah al-Husayn (peace be upon him) on its first day, for it has been narrated from al-Sadiq (2) (peace be upon him) that he said: (Whoever visits al-Husayn ibn 'Ali (peace be upon them) on the first day of Rajab, God forgives him absolutely) (3).",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "(5) In the two manuscript copies (B) and (C) it is added: \"Abu 'Abd Allah Ja'far ibn Muhammad al-Sadiq.\""
+      },
+      {
+       "ref": 3,
+       "text": "(6) Kamil al-Ziyarat: 182, and Misbah al-Mutahajjid: 737."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Whoever is not able to visit Abu 'Abd Allah (4) (peace be upon him) on this day, let him visit some of the shrines (5) of the masters (peace be upon them). If he is not able to do that,",
+     "footnotes": [
+      {
+       "ref": 4,
+       "text": "(7) In the two manuscript copies (B) and (C): \"Abu 'Abd Allah al-Husayn.\""
+      },
+      {
+       "ref": 5,
+       "text": "(8) And in the two manuscript copies (B) and (C) it is added: \"the Imams.\""
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 57
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "1- (3) al-Ma'ida: 27. (,) al-Tusi said in Misbah al-Mutahajjid: 735 (and it has been narrated from them (peace be upon them) that the 'umra in Rajab follows the hajj)."
+    },
+    {
+     "type": "p",
+     "text": "2- (5) In the two manuscript copies (B) and (C) it is added: \"Abu 'Abd Allah Ja'far ibn Muhammad al-Sadiq.\""
+    },
+    {
+     "type": "p",
+     "text": "3- (6) Kamil al-Ziyarat: 182, and Misbah al-Mutahajjid: 737."
+    },
+    {
+     "type": "p",
+     "text": "4- (7) In the two manuscript copies (B) and (C): \"Abu 'Abd Allah al-Husayn.\""
+    },
+    {
+     "type": "p",
+     "text": "5- (8) And in the two manuscript copies (B) and (C) it is added: \"the Imams.\""
+    },
+    {
+     "type": "p",
+     "text": "then let him send them greetings of peace, and strive in works of piety and good deeds."
+    },
+    {
+     "type": "p",
+     "text": "On the third day of it, in the year 254 AH, two hundred and fifty-four of the Hijra, occurred the death of our master Abu al-Hasan 'Ali ibn Muhammad (1), the Master of the Military Camp (peace be upon him), and he was on that day forty (2) years old.",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "In the two manuscript copies (B) and (C): \"Muhammad al-Hadi.\""
+      },
+      {
+       "ref": 2,
+       "text": "In the two manuscript copies (B) and (C): forty-one.\nI say: and this is what al-Tusi said in Misbah al-Mutahajjid: 741."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the middle day of it, five months after the Hijra, the Messenger of God (may God bless him and his Household) contracted the marriage knot of the Commander of the Faithful 'Ali (3) (peace be upon him) to his daughter Fatima (4) (peace be upon her), and on that occasion the angels were made witnesses for him and for her. Her age on that day was eleven years (5), upon her be salutation and good pleasure.",
+     "footnotes": [
+      {
+       "ref": 3,
+       "text": "In the two manuscript copies (B) and (C): \"'Ali ibn Abi Talib.\""
+      },
+      {
+       "ref": 4,
+       "text": "In the two manuscript copies (B) and (C): \"Fatima al-Zahra' al-Batul.\""
+      },
+      {
+       "ref": 5,
+       "text": "In the two manuscript copies (B) and (C) it is added: \"and in one narration, thirteen years.\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It is recommended on this day to fast, to visit the shrines — upon their inhabitants be peace — and to supplicate in it with the supplication of Umm Dawud. It is found in the books of our companions with an exposition that this place cannot accommodate, (6) on account of the brevity we have intended.",
+     "footnotes": [
+      {
+       "ref": 6,
+       "text": "In the two manuscript copies (B) and (C): \"which this book cannot accommodate.\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On this day, in the year (2) two of the Hijra, the qibla was turned from Bayt al-Maqdis to the Ka'ba. The people were in the 'asr prayer, and they turned from it toward the Sacred House (7).",
+     "footnotes": [
+      {
+       "ref": 7,
+       "text": "Ibn Kathir said in al-Sira al-Nabawiyya 2: 372 (and this was stated by Qatada and Zayd ibn Aslam, and it is a narration from Muhammad ibn Ishaq)."
+      }
+     ]
+    },
+    {
+     "type": "page",
+     "n": 58
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "On the twenty-second (1) day of it, the Commander of the Faithful 'Ali ibn Abi Talib (peace be upon him) — upon him be the most excellent prayer and peace — was born in Mecca, in the Sacred House, (2) in the year thirty of the Year of the Elephant; and it is a day of joy for the people of faith (3).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "Thus in most of the copies.\nI say: what is agreed upon among the people of the veil is that he was born on the thirteenth day."
+      },
+      {
+       "ref": 2,
+       "text": "Added in \"B and C\": \"and his birth was in the interior of the Ka'ba, in the Sacred House of God.\""
+      },
+      {
+       "ref": 3,
+       "text": "What is between the brackets is not in the two manuscript copies (B) and (C)."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the twenty-second (4) day of it, in the year (60) sixty of the Hijra, occurred the destruction of Mu'awiya ibn Abi Sufyan, and his age on that day was seventy-eight years; and it is a day of joy for the believers (5), and of grief for the people of unbelief and tyranny.",
+     "footnotes": [
+      {
+       "ref": 4,
+       "text": "In the two manuscript copies (B) and (C): \"the twelfth.\" And in them the mention of this day precedes the middle day, so note."
+      },
+      {
+       "ref": 5,
+       "text": "In the two manuscript copies (B) and (C): \"for the people of faith.\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the twenty-fifth day of it, in the year three (6) and one hundred and eighty of the Hijra (7), occurred the death of our master Abu al-Hasan Musa ibn Ja'far (peace be upon them), killed in the prison of al-Isnadi ibn Shahik, and he (peace be upon him) (8) was on that day fifty-five years old; and it is a day on which the sorrows of the Household of Muhammad (peace be upon them) are renewed.",
+     "footnotes": [
+      {
+       "ref": 6,
+       "text": "In the two manuscript copies (B) and (C): \"eight.\""
+      },
+      {
+       "ref": 7,
+       "text": "To this also Ibn Abi al-Thalj attested in Tarikh al-A'imma: 11, and al-Shaykh al-Saduq in 'Uyun al-Akhbar 1:\n104, hadith no. 7.\nAnd the author, may his secret be sanctified, said in Kitab al-Ansab from al-Muqni'a: 73: \"lasta baqina min\""
+      },
+      {
+       "ref": 8,
+       "text": "In the two manuscript copies (B) and (C): \"the chief of police for al-Rashid, and his age.\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the twenty-seventh day thereof was the mission of the Prophet (may God bless him and his Household)."
+    },
+    {
+     "type": "page",
+     "n": 59
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "Whoever fasts it, God writes for him the fast of sixty years (1).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "It has been narrated by al-Shaykh al-Kulayni in al-Kafi, vol. 4, p. 148, hadith no. 1-2; by al-Shaykh al-Saduq in al-Faqih 2:54 and in Fada'il al-Ashhur al-Thalatha, p. 20, hadith no. 6; and by al-Shaykh al-Tusi in al-Tahdhib 4:"
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And it has been narrated from the two truthful ones (peace be upon them) that they said: Whoever prays twelve rak'ahs on the twenty-seventh day of Rajab, reciting in every rak'ah the Opening of the Book and Surat Ya-Sin, then, when he has finished this prayer, recites after it the Opening of the Book three times and the three protective surahs four times, and says: \"Glory be to God, and praise be to God, and there is no god but God, and God is most great\" four times, and says: \"O God, my Lord, I associate nothing with Him\" four times, then supplicates, his supplication will be answered in everything for which he supplicates, unless he supplicates for a calamity upon a believing people or for the severing of kinship (2).",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "304, hadith no. 919, through their chains from al-Sadiq, al-Kazim, and al-Rida (peace be upon them), that its reward is equal to sixty months.\n(2) It has been narrated by al-Shaykh al-Kulayni in al-Kafi, vol. 1, p. 469, hadith no. 7, with some difference."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It is a noble day of great blessing, and it is recommended therein to give alms, to volunteer in good deeds, and to bring joy to the people of faith."
+    },
+    {
+     "type": "p",
+     "text": "* * *"
+    },
+    {
+     "type": "page",
+     "n": 60
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "2- 304, hadith no. 919, through their chains from al-Sadiq, al-Kazim, and al-Rida (peace be upon them), that its reward is equal to sixty months. (2) It has been narrated by al-Shaykh al-Kulayni in al-Kafi, vol. 1, p. 469, hadith no. 7, with some difference."
+    }
+   ]
+  },
+  {
+   "id": "ch-016",
+   "title": "شهر شعبان",
+   "depth": 1,
+   "volume": 1,
+   "source_ref": "2606-A-13900130-masarr-alshiah_split_062.htm",
+   "blocks": [
+    {
+     "type": "h",
+     "level": 2,
+     "text": "The Month of Sha'ban"
+    },
+    {
+     "type": "p",
+     "text": "The month of Sha'ban is a noble month, of great blessings (1), and fasting it is a practice from the practices of the Prophet (may God bless him and his Household).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "In \"B\": \"of great blessing\"."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On the third day thereof is the birth of al-Husayn (peace be upon him) (2). And on the second day thereof, in the second year of the Hijra, the obligation of fasting the month of Ramadan was revealed (3).",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "In \"B\": \"Abu 'Abd Allah al-Husayn ibn 'Ali (peace be upon them both) was born, and it was a Thursday, and fasting on it carries a great reward.\" The author, may his secret be sanctified, mentioned in his Irshad, p. 198: \"He (peace be upon him) was born when five nights had passed of Sha'ban\"; and in the book al-Ansab from al-Muqni'a, p. 72: \"He (peace be upon him) was born at the end of Rabi' al-Awwal.\""
+      },
+      {
+       "ref": 3,
+       "text": "Thus in the original, with the second day placed after the third; but in copy \"J\" the second day comes before it, and copy \"B\" is devoid of it."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And on the night of the middle thereof, in the year two hundred and fifty-four of the Hijra, was the birth of our master (4), the Master of the Age, may God's blessings be upon him and upon his pure forefathers.",
+     "footnotes": [
+      {
+       "ref": 4,
+       "text": "In the two manuscript copies \"B\" and \"J\": \"the birth of our master Abu al-Qasim Muhammad ibn al-Hasan\"."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "It is recommended on this night to perform the ritual bath and to keep it alive with prayer and supplication (5).",
+     "footnotes": [
+      {
+       "ref": 5,
+       "text": "Not in \"B\"."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "On this night is the visitation of our master Abu 'Abd Allah al-Husayn ibn 'Ali (peace be upon him), for it has been narrated from the two truthful ones (peace be upon them) that they said: When it is the night of the middle of Sha'ban, a caller calls out from the highest horizon: \"O visitors of the grave of al-Husayn ibn"
+    },
+    {
+     "type": "page",
+     "n": 61
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "'Ali, return, forgiven; your reward is upon your Lord and upon Muhammad, your Prophet\" (1).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "It has been narrated by Ibn Qulawayh in Kamil al-Ziyarat, p. 179 (Chapter 72), hadith no. 1 and 3."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "Whoever is unable to visit al-Husayn ibn 'Ali (peace be upon them both) on this night, let him visit another of the Imams (peace be upon them); and if he is not able to do that, let him gesture to them with the greeting of peace and keep it alive with prayer and supplication."
+    },
+    {
+     "type": "p",
+     "text": "And it has been narrated that the Commander of the Faithful (peace be upon him) used not to sleep on three nights in the year: the night of the twenty-third of the month of Ramadan, and he would say, \"It is the night which is hoped to be the Night of Decree\"; the night of the Breaking of the Fast, and he would say, \"On this night the hired worker is given his wage\"; and the night of the middle of Sha'ban, and he would say, \"On this night every wise affair is apportioned.\" And it is a night which the Muslims in general, and the People of the Book, hold in great esteem (2).",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "Al-Shaykh al-Tusi narrated in Misbah al-Mutahajjid, p. 783, through his chain from Abu al-Hasan al-Rida (peace be upon him), who said: \"The Commander of the Faithful used not to sleep on three nights: the night of the twenty-third of the month of Ramadan, the night of the Breaking of the Fast, and the night of the middle of Sha'ban; and on it provisions, lifespans, and what is to be in the year are apportioned.\""
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And it has been narrated from al-Sadiq Ja'far ibn Muhammad (peace be upon them both) that he said: \"When it is the night of the middle of Sha'ban, God (Most High) grants permission to the angels to descend from heaven to earth, and on it the gates of the gardens are opened, and on it supplication is answered. So let the servant pray therein four rak'ahs, reciting in every rak'ah the Opening of the Book once and Surat al-Ikhlas one hundred times. Then, when he has finished them, let him spread out his hands in supplication and say in his supplication: 'O God, I am in need before You, and I seek refuge in You, and I fear You, and I seek shelter with You. My Lord, do not change my name, nor alter my body. I seek refuge in Your pardon from Your punishment, and I seek refuge in Your good pleasure from Your wrath, and I seek refuge in Your mercy from Your chastisement. You are as You have praised Yourself, and above what the speakers say. Bless Muhammad and the Household of Muhammad, and do with me such-and-such,' and let him ask for his needs,"
+    },
+    {
+     "type": "page",
+     "n": 62
+    },
+    {
+     "type": "hr"
+    },
+    {
+     "type": "p",
+     "text": "for God (Most High) is munificent and generous\" (1).",
+     "footnotes": [
+      {
+       "ref": 1,
+       "text": "Al-Shaykh narrated in the aforementioned source, p. 762, through his chain from Abu Yahya al-San'ani, from Abu Ja'far and Abu 'Abd Allah (peace be upon them both), and he said: \"Thirty men whose reliability is trusted narrated it from them both; they said: 'When it is the night of the middle of Sha'ban, pray four rak'ahs.'\" And he mentioned something close to what has preceded, with a slight difference in the explanation of the supplication.\nI say: The author mentioned the aforementioned supplication, with a slight difference, in al-Muqni'a, p. 37, so take note."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "And it has been narrated that whoever performs this prayer on the night of the middle of Sha'ban, God, glory be to Him (2), shall forgive his sins, fulfil his needs, and grant him his request (3).",
+     "footnotes": [
+      {
+       "ref": 2,
+       "text": "In the two manuscripts (B) and (C): \"Most High for him.\""
+      },
+      {
+       "ref": 3,
+       "text": "In the two manuscripts (B) and (C) there is an addition: as a generosity from Him to His servants, and a favour from Him upon them.\nIn (B): The copying of al-Tawarikh al-Shar'iyya 'an al-A'imma al-Mahdiyya (may God's blessings be upon them all) was completed on 16 of the month of Rabi' al-Thani of the year 968."
+      }
+     ]
+    },
+    {
+     "type": "p",
+     "text": "The completion of the fair copy of these leaves, with the aid of God and His good success, came about on the sixteenth of Rabi' al-Awwal in the year three hundred and eighty-nine, at the hand of the poor servant in need of God the Self-Sufficient, Muhammad b. Muhammad b. al-Nu'man, may God set his state aright."
+    },
+    {
+     "type": "p",
+     "text": "Written by al-Muzaffar b. 'Ali b. Mansur al-Salar, may God make his deed good... in the month of Rabi' al-Thani of the year three hundred and ninety-one, praising, invoking blessing upon Him, and seeking forgiveness."
+    },
+    {
+     "type": "p",
+     "text": "* * *"
+    },
+    {
+     "type": "page",
+     "n": 63
+    },
+    {
+     "type": "hr"
+    }
+   ]
+  },
+  {
+   "id": "ch-017",
+   "title": "تعريف مرکز",
+   "depth": 0,
+   "volume": 1,
+   "source_ref": "2606-A-13900130-masarr-alshiah_split_065.htm",
+   "blocks": [
+    {
+     "type": "h",
+     "level": 1,
+     "text": "About the Center"
+    },
+    {
+     "type": "p",
+     "text": "In the name of God, the Most Gracious, the Most Merciful"
+    },
+    {
+     "type": "p",
+     "text": "Strive with your possessions and your selves in the way of God; that is better for you, if you but knew"
+    },
+    {
+     "type": "p",
+     "text": "(Al-Tawbah: 41)"
+    },
+    {
+     "type": "p",
+     "text": "For several years until now, the al-Qa'imiyya Center for Computer Research has been producing mobile phone programs and digital libraries and offering them free of charge. This center enjoys great popularity and is supported by gifts, vows, endowments, and the allocation of the blessed share for the Imam (peace be upon him). For further service, you may also join the benefactors of the center wherever you are."
+    },
+    {
+     "type": "p",
+     "text": "Do you know that not every wealth deserves to be spent in the way of the Ahl al-Bayt (peace be upon them)?"
+    },
+    {
+     "type": "p",
+     "text": "And will not every person attain this success?"
+    },
+    {
+     "type": "p",
+     "text": "Congratulations to you."
+    },
+    {
+     "type": "p",
+     "text": "Card number:"
+    },
+    {
+     "type": "p",
+     "text": "6104-3388-0008-7732"
+    },
+    {
+     "type": "p",
+     "text": "Mellat Bank account number:"
+    },
+    {
+     "type": "p",
+     "text": "9586839652"
+    },
+    {
+     "type": "p",
+     "text": "SHEBA account number:"
+    },
+    {
+     "type": "p",
+     "text": "IR390120020000009586839652"
+    },
+    {
+     "type": "p",
+     "text": "Name: (Ghaemiyeh Institute for Computer Research)."
+    },
+    {
+     "type": "p",
+     "text": "Deposit your gift amounts."
+    },
+    {
+     "type": "p",
+     "text": "Central office address:"
+    },
+    {
+     "type": "p",
+     "text": "Isfahan, Abd al-Razzaq Street, Haj Muhammad Ja'far Abadeh'i Market, Shahid Muhammad Hasan Tavakkoli Alley, No. 129, first floor."
+    },
+    {
+     "type": "p",
+     "text": "Website address: www.ghbook.ir"
+    },
+    {
+     "type": "p",
+     "text": "Email: Info@ghbook.ir"
+    },
+    {
+     "type": "p",
+     "text": "Central office telephone: 03134490125"
+    },
+    {
+     "type": "p",
+     "text": "Tehran office telephone: 88318722 - 021"
+    },
+    {
+     "type": "p",
+     "text": "Sales department: 09132000109 User affairs: 09132000109."
+    }
+   ]
+  }
+ ]
+}
