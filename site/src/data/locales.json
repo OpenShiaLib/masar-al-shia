@@ -19,7 +19,7 @@
     "en": {
       "label": "English",
       "dir": "ltr",
-      "translated": true
+      "translated": false
     },
     "fr": {
       "label": "Français",
